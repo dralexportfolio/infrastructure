@@ -54,7 +54,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Description: Compute an RGB object using an interpolation parameter on a list of RGB objects
 
-- Inputs: parameter : Any, rgb_spectrum : List[RGB] = DEFAULT_SPECTRUM, normalize_flag : bool = True
+- Inputs: Any, List[RGB] = DEFAULT_SPECTRUM, bool = True
 
 - Outputs: RGB
 
