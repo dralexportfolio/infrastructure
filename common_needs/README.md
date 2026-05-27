@@ -52,11 +52,11 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### customSpectrum
 
-- Description: Return RGB values as a tuple of values between 0 and 255
+- Description: Compute an RGB object using an interpolation parameter on a list of RGB objects
 
-- Inputs: N/A
+- Inputs: parameter:Any, rgb_spectrum:List[RGB] = DEFAULT_SPECTRUM, normalize_flag:bool = True
 
-- Outputs: Tuple[int, int, int]
+- Outputs: RGB
 
 # LaTeX Helper [(Link)](/common_needs/latex_helper.py)
 
