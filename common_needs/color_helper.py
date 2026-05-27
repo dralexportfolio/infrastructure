@@ -182,7 +182,7 @@ for color_scale_type in ["cyclical", "diverging", "qualitative", "sequential"]:
 #################################################################
 ### Define a function for generating RGB values on a spectrum ###
 #################################################################
-# Define the default RGB list for the custom spectrum
+# Define the default list of RGB objects for use in the customSpectrum function
 DEFAULT_SPECTRUM = []
 DEFAULT_SPECTRUM.append(RGB((255, 0, 255)))		# purple
 DEFAULT_SPECTRUM.append(RGB((0, 0, 255)))		# blue
