@@ -192,7 +192,7 @@ DEFAULT_SPECTRUM.append(RGB((255, 0, 0)))		# red
 
 # Define the function for generating based on a parameter
 def customSpectrum(parameter:Any, rgb_spectrum:list = DEFAULT_SPECTRUM, normalize_flag:bool = True) -> RGB:
-	# Compute an RGB object using a spectrum on the
+	# Compute an RGB object using an interpolation parameter on a list of RGB objects
 	assert isNumeric(parameter, include_numpy_flag = False) == True, "customSpectrum: Provided value for 'parameter' must be a float or int object"
 	assert 0 <= parameter and parameter <= 1, "customSpectrum: Provided value for 'parameter' must be >= 0 and <= 1"
 	assert type(rgb_spectrum) == list, "customSpectrum: Provided value for 'rgb_spectrum' must be a list object"
