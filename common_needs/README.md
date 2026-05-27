@@ -1,14 +1,14 @@
-# Common Needs
+# Common Needs: General Information
 
 The 'common_needs' repository contains frequently used code which is a shared dependency for multiple projects.
 
-## color_helper.py
+# color_helper.py
 
-### RGB Class
+## RGB Class
 
-#### RGB.\_\_init\_\_
+### RGB.\_\_init\_\_
 
-#### RGB.asStringHex
+### RGB.asStringHex
 
 - Description: Return RGB values a string of hexadecimal digits
 
@@ -16,7 +16,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: str
 
-#### RGB.asStringTuple
+### RGB.asStringTuple
 
 - Description: Return RGB values as a string of values between 0 and 255
 
@@ -24,7 +24,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: str
 
-#### RGB.asTupleFloat
+### RGB.asTupleFloat
 
 - Description: Return RGB values as a tuple of values between 0 and 1
 
@@ -32,7 +32,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: Tuple[float, float, float]
 
-#### RGB.asTupleInt
+### RGB.asTupleInt
 
 - Description: Return RGB values as a tuple of values between 0 and 255
 
@@ -40,28 +40,28 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: Tuple[int, int, int]
 
-### Defined Constants
+## Defined Constants
 
-#### ALL_MATPLOTLIB_COLORMAPS
+### ALL_MATPLOTLIB_COLORMAPS
 
-#### ALL_PLOTLY_COLOR_SCALES_BY_TYPE
+### ALL_PLOTLY_COLOR_SCALES_BY_TYPE
 
-#### DEFAULT_SPECTRUM
+### DEFAULT_SPECTRUM
 
-### Defined Functions
+## Defined Functions
 
-#### customSpectrum
+### customSpectrum
 
-## latex_helper.py
+# latex_helper.py
 
-## privacy_helper.py
+# privacy_helper.py
 
-## spline_helper.py
+# spline_helper.py
 
-## sqlite_helper.py
+# sqlite_helper.py
 
-## tkinter_helper.py
+# tkinter_helper.py
 
-## type_helper.py
+# type_helper.py
 
-## vector_helper.py
+# vector_helper.py
