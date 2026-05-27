@@ -123,7 +123,7 @@ class Spline(ABC):
 		return plot_results
 					
 	def plot(self, x_lower:Any = None, x_upper:Any = None, save_flag:bool = False, show_flag:bool = True, used_engine:str = "matplotlib"):
-		# Save and/or show a plot representing the current spline information
+		# Save and/or show a plot representing the current spline information between the provided lower and upper bounds using the given engine
 		# Verify the inputs
 		assert type(save_flag) == bool, "Spline::plot: Provided value for 'save_flag' must be bool object"
 		assert type(show_flag) == bool, "Spline::plot: Provided value for 'show_flag' must be bool object"
