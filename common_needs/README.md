@@ -1,4 +1,4 @@
-# Common Needs -- General Information
+# Common Needs - General Information
 
 The 'common_needs' repository contains frequently used code which is a shared dependency for multiple projects.
 
