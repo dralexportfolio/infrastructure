@@ -102,9 +102,49 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: N/A
 
+### Spline.evaluate
+
+- Description: Determine the y-value of the spline at the provided x-value (note: abstract version verifies inputs and computes region index)
+
+- Inputs: Any
+
+- Outputs: Any
+
 ## LinearSpline Class
 
+### LinearSpline.\_\_init\_\_
+
+- Description: Use the super-class's init function, then pre-compute the base values and slope needed for this spline
+
+- Inputs: list, list
+
+- Outputs: N/A
+
+### LinearSpline.evaluate
+
+- Description: Determine the y-value of the spline at the provided x-value
+
+- Inputs: Any
+
+- Outputs: Any
+
 ## NaturalCubicSpline
+
+### NaturalCubicSpline.\_\_init\_\_
+
+- Description: Use the super-class's init function, then solve a system to get needed polynomial coefficients
+
+- Inputs: list, list
+
+- Outputs: N/A
+
+### NaturalCubicSpline.evaluate
+
+- Description: Determine the y-value of the spline at the provided x-value
+
+- Inputs: Any
+
+- Outputs: Any
 
 # SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
 
