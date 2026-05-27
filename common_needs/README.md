@@ -8,6 +8,12 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### RGB.\_\_init\_\_
 
+- Description: Attempt to extract and store red, green and blue values from a variety of possible input formats
+
+- Inputs: Any
+
+- Outputs: N/A
+
 ### RGB.asStringHex
 
 - Description: Return RGB values a string of hexadecimal digits
@@ -44,9 +50,15 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### ALL_MATPLOTLIB_COLORMAPS
 
+- Description: 
+
 ### ALL_PLOTLY_COLOR_SCALES_BY_TYPE
 
+- Description: 
+
 ### DEFAULT_SPECTRUM
+
+- Description: 
 
 ## Defined Functions
 
