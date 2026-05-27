@@ -28,7 +28,8 @@ rgb_decorator = privacyDecorator(["_red_value",			# class variables
 class RGB:
 	### Initialize the class ###
 	def __init__(self, input_value:Any):
-		# Attempt to extract the red, green and blue values from the input value
+		# Attempt to extract and store red, green and blue values from a variety of possible input formats
+		# Try to extract the red, green and blue values from the input value
 		if type(input_value) in [list, tuple]:
 			# Verify the inputs
 			assert len(input_value) == 3, "RGB::__init__: If provided value for 'input_value' is a list or tuple then it must be of length 3"
