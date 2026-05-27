@@ -1,61 +1,169 @@
-# Board Games
+# Board Games - General Information
 
 The 'board_games' repository contains the building blocks needed for rendering game boards using beveled polygons.
 
-## Board.py
+#  Tiled Boards [(Link)](/board_games/Board.py)
 
-### Board Class
+## Board Class
 
-#### Board.\_\_init\_\_
+### Board.\_\_init\_\_
 
-#### Board. preprocessAllBevelInfo
+- Description: 
 
-#### Board. preprocessAllSunInfo
+- Inputs: 
 
-#### Board. closeFigures
+- Outputs: 
 
-#### Board. setTintShade
+### Board.preprocessAllBevelInfo
 
-#### Board. render
+- Description: 
 
-## Polygon.py
+- Inputs: 
 
-### Polygon Class
+- Outputs: 
 
-#### Polygon.\_\_init\_\_
+### Board.preprocessAllSunInfo
 
-#### Polygon.rotate
+- Description: 
 
-#### Polygon.scale
+- Inputs: 
 
-#### Polygon.closeFigure
+- Outputs: 
 
-#### Polygon.preprocessBevelInfo
+### Board.closeFigures
 
-#### Polygon.preprocessSunInfo
+- Description: 
 
-#### Polygon.computeRenderInfo
+- Inputs: 
 
-#### Polygon.render
+- Outputs: 
 
-#### Polygon.getInfo
+### Board.setTintShade
 
-### Defined Constants
+- Description: 
 
-#### SQUARE_1x1
+- Inputs: 
 
-#### TRIANGLE_1x1_NE
+- Outputs: 
 
-#### TRIANGLE_1x1_NW
+### Board.render
 
-#### TRIANGLE_1x1_SE
+- Description: 
 
-#### TRIANGLE_1x1_SW
+- Inputs: 
 
-#### HEXAGON_2x3
+- Outputs: 
 
-#### HEXAGON_3x2
+# Beveled Polygons (Link)](/board_games/Polygon.py)
 
-#### HEXAGON_REGULAR_TALL
+## Polygon Class
 
-#### HEXAGON_REGULAR_WIDE
+### Polygon.\_\_init\_\_
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.rotate
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.scale
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.closeFigure
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.preprocessBevelInfo
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.preprocessSunInfo
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.computeRenderInfo
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.render
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Polygon.getInfo
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+## Defined Constants
+
+### SQUARE_1x1
+
+- Description: 
+
+### TRIANGLE_1x1_NE
+
+- Description: 
+
+### TRIANGLE_1x1_NW
+
+- Description: 
+
+### TRIANGLE_1x1_SE
+
+- Description: 
+
+### TRIANGLE_1x1_SW
+
+- Description: 
+
+### HEXAGON_2x3
+
+- Description: 
+
+### HEXAGON_3x2
+
+- Description: 
+
+### HEXAGON_REGULAR_TALL
+
+- Description: 
+
+### HEXAGON_REGULAR_WIDE
+
+- Description: 
