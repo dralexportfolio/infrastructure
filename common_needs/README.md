@@ -52,16 +52,16 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### customSpectrum
 
-# latex_helper.py
+# LaTeX Helper [(Link)](/common_needs/latex_helper.py)
 
-# privacy_helper.py
+# Privacy Helper [(Link)](/common_needs/privacy_helper.py)
 
-# spline_helper.py
+# Spline Helper [(Link)](/common_needs/spline_helper.py)
 
-# sqlite_helper.py
+# SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
 
-# tkinter_helper.py
+# Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
-# type_helper.py
+# Type Helper [(Link)](/common_needs/type_helper.py)
 
-# vector_helper.py
+# Vector Helper [(Link)](/common_needs/vector_helper.py)
