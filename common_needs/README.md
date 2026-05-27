@@ -76,6 +76,38 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
 
+## Spline Class
+
+### Spline.\_\_init\_\_
+
+- Description: 
+
+- Inputs: 
+
+- Outputs: 
+
+### Spline.getPlotInfo
+
+- Description: Return a dictionary of information required for plotting this spline between the provided lower and upper bounds
+
+- Inputs: Any = None, Any = None
+
+- Outputs: dict
+
+### Spline.plot
+
+- Description: 
+
+- Inputs: Any = None, Any = None, bool = False, bool = True, str = "matplotlib"
+
+- Outputs: N/A
+
+## LinearSpline Class
+
+## LinearSpline Class
+
+## NaturalCubicSpline
+
 # SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
 
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
