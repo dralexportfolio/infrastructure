@@ -11,7 +11,6 @@ The 'common_needs' repository contains frequently used code which is a shared de
 #### RGB.asStringHex
 
 - Description:
-
 - Inputs:
 
 - Outputs:
