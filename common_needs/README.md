@@ -2,7 +2,7 @@
 
 The 'common_needs' repository contains frequently used code which is a shared dependency for multiple projects.
 
-# [Color Helper](/color_helper.py)
+# Color Helper [(Link)](/common_needs/color_helper.py)
 
 ## RGB Class
 
