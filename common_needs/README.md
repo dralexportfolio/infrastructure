@@ -104,8 +104,6 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ## LinearSpline Class
 
-## LinearSpline Class
-
 ## NaturalCubicSpline
 
 # SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
