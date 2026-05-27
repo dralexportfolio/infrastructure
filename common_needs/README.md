@@ -52,6 +52,12 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### customSpectrum
 
+- Description: Return RGB values as a tuple of values between 0 and 255
+
+- Inputs: N/A
+
+- Outputs: Tuple[int, int, int]
+
 # LaTeX Helper [(Link)](/common_needs/latex_helper.py)
 
 # Privacy Helper [(Link)](/common_needs/privacy_helper.py)
