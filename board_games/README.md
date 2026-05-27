@@ -54,7 +54,7 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 - Outputs: 
 
-# Beveled Polygons (Link)](/board_games/Polygon.py)
+# Beveled Polygons [(Link)](/board_games/Polygon.py)
 
 ## Polygon Class
 
