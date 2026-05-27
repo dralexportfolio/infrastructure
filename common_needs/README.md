@@ -50,15 +50,15 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### ALL_MATPLOTLIB_COLORMAPS
 
-- Description: 
+- Description: A dictionary where keys are matplotlib colormap names and values are lists of RGB objects
 
 ### ALL_PLOTLY_COLOR_SCALES_BY_TYPE
 
-- Description: 
+- Description: A dictionary (split into scale types) where keys are plotly color scale names and values are lists of RGB objects
 
 ### DEFAULT_SPECTRUM
 
-- Description: 
+- Description: The default list of RGB objects for use in the customSpectrum function
 
 ## Defined Functions
 
