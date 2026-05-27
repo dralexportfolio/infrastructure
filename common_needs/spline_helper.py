@@ -92,7 +92,7 @@ class Spline(ABC):
 					return region_index
 					
 	def getPlotInfo(self, x_lower:Any = None, x_upper:Any = None) -> dict:
-		# Return a dictionary of information required for plotting this spline
+		# Return a dictionary of information required for plotting this spline between the provided lower and upper bounds
 		# Verify the inputs
 		assert x_lower is None or isNumeric(x_lower, include_numpy_flag = False) == True, "Spline::getPlotInfo: If provided, value for 'x_lower' must be a numeric"
 		assert x_upper is None or isNumeric(x_upper, include_numpy_flag = False) == True, "Spline::getPlotInfo: If provided, value for 'x_upper' must be a numeric"
