@@ -217,6 +217,7 @@ linear_spline_decorator = privacyDecorator(spline_private_attributes + linear_sp
 class LinearSpline(Spline):
 	### Initialize the class ###
 	def __init__(self, x_values:list, y_values:list):
+		# Use the super-class's init function, then pre-compute the base values and slope needed for this spline
 		# Initialize via the super-class
 		super().__init__(x_values = x_values, y_values = y_values)
 		
@@ -265,6 +266,7 @@ natural_cubic_spline_decorator = privacyDecorator(spline_private_attributes + na
 class NaturalCubicSpline(Spline):
 	### Initialize the class ###
 	def __init__(self, x_values:list, y_values:list):
+		# Use the super-class's init function, then solve a system to get needed polynomial coefficients
 		# Initialize via the super-class
 		super().__init__(x_values = x_values, y_values = y_values)
 
