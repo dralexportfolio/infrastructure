@@ -45,6 +45,7 @@ natural_cubic_spline_private_attributes = ["_base_x_value_per_index",				# class
 class Spline(ABC):
 	### Initialize the class ###
 	def __init__(self, x_values:list, y_values:list):
+		# Perform abstract but necessary processing and verification on the provided x-values and y-values
 		# Verify the inputs
 		assert isListWithNumericEntries(x_values, include_numpy_flag = False) == True, "Spline::__init__: Provided value for 'x_values' must be a list of numeric entries"
 		assert isListWithNumericEntries(y_values, include_numpy_flag = False) == True, "Spline::__init__: Provided value for 'y_values' must be a list of numeric entries"
