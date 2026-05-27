@@ -80,11 +80,11 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### Spline.\_\_init\_\_
 
-- Description: 
+- Description: Perform abstract but necessary processing and verification on the provided x-values and y-values
 
-- Inputs: 
+- Inputs: list, list
 
-- Outputs: 
+- Outputs: N/A
 
 ### Spline.getPlotInfo
 
