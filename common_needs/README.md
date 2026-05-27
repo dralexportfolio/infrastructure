@@ -96,7 +96,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ### Spline.plot
 
-- Description: Save and/or show a plot representing spline information between the provided lower and upper bounds using the given engine
+- Description: Save and/or show a plot showing spline information between the provided lower and upper bounds using the given engine
 
 - Inputs: Any = None, Any = None, bool = False, bool = True, str = "matplotlib"
 
