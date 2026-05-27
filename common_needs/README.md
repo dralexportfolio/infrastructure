@@ -76,7 +76,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
 
-## Spline Class
+## Spline(ABC) Class
 
 ### Spline.\_\_init\_\_
 
@@ -110,7 +110,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: Any
 
-## LinearSpline Class
+## LinearSpline(Spline) Class
 
 ### LinearSpline.\_\_init\_\_
 
@@ -128,7 +128,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: Any
 
-## NaturalCubicSpline
+## NaturalCubicSpline(Spline) Class
 
 ### NaturalCubicSpline.\_\_init\_\_
 
