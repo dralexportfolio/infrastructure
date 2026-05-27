@@ -1,7 +1,7 @@
-# Dimensional Analysis
+# Dimensional Analysis - General Information
 
 The 'dimensional_analysis' repository contains code for principal component analysis as well as pointwise dimension estimate for a variety of data sets.
 
-## dimension_reduction.py
+## Dimension Reduction [(Link)](/dimensional_analysis/dimension_reduction.py)
 
-## persisten_dimension.py
+## Persistent Dimension Estimation [(Link)](/dimensional_analysis/persistent_dimension.py)
