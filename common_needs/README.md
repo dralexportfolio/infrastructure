@@ -288,7 +288,7 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 - Description: A list containing the column types allowed by SQLite3, used by several functions contained in this script to make sure additions to the db file are valid
 
-## Defined Function(s)
+## Defined Function(s) — Table Management
 
 ### addTable
 
@@ -305,6 +305,8 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 - Inputs: ConnectionManager, str
 
 - Outputs: N/A
+
+## Defined Function(s) — Reading From Database
 
 ### getExistingTables
 
@@ -369,6 +371,82 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 - Inputs: ConnectionManager, str, str, int
 
 - Outputs: Any
+
+## Defined Function(s) — Writing To Database
+
+### appendColumn
+
+- Description: Add a new empty column to the right of an existing table in the given db file, populate it if new column is provided
+
+- Inputs: ConnectionManager, str, str, str, list = None
+
+- Outputs: N/A
+
+### appendRow
+
+- Description: Add a new empty row to the bottom of an existing table in the given db file, populate it if new row is provided
+
+- Inputs: ConnectionManager, str, list = None
+
+- Outputs: N/A
+
+### deleteColumn
+
+- Description: Delete a column from an existing table in the given db file
+
+- Inputs: ConnectionManager, str, str
+
+- Outputs: N/A
+
+### deleteRow
+
+- Description: Delete a row from an existing table in the given db file and update the 'row_index' column
+
+- Inputs: ConnectionManager, str, int
+
+- Outputs: N/A
+
+### replaceColumn
+
+- Description: Replace an existing column with new values in an existing table in the given db file
+
+- Inputs: ConnectionManager, str, str, list
+
+- Outputs: N/A
+
+### replaceRow
+
+- Description: Replace an existing row with new values in an existing table in the given db file
+
+- Inputs: ConnectionManager, str, int, list
+
+- Outputs: N/A
+
+### replaceEntry
+
+- Description: Replace an entry at the given row and column for an existing table in the given db file
+
+- Inputs: ConnectionManager, str, str, int, Any
+
+- Outputs: N/A
+
+### swapRows
+
+- Description: Swap two existing rows with each others' values in an existing table in the given db file
+
+- Inputs: ConnectionManager, str, int, int
+
+- Outputs: N/A
+
+## Defined Function(s) — Sorting Tables
+
+### sortTable
+
+- Description: Replace the given table with a version sorted in the needed order
+
+- Inputs: ConnectionManager, str, str, bool
+
+- Outputs: N/A
 
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
