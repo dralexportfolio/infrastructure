@@ -130,7 +130,7 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 - Outputs: 
 
-## Defined Constants
+## Defined Constant(s)
 
 ### SQUARE_1x1 — Polygon
 
