@@ -354,7 +354,7 @@ def getRowCount(connection_manager:ConnectionManager, table_name:str) -> int:
 	return row_count
 
 def readTable(connection_manager:ConnectionManager, table_name:str) -> dict:
-	# Read the needed table from the given db file
+	# Read the entire needed table from the given db file
 	# Verify the provided connection manager input
 	assert type(connection_manager) == ConnectionManager, "readTable: Provided value for 'connection_manager' must be a ConnectionManager object"
 	assert connection_manager.getActiveFlag() == True, "readTable: Provided value for 'connection_manager' must represent an active connection to a db file"
