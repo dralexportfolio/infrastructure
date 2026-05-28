@@ -578,6 +578,8 @@ In addition to a lack of privacy, Python inherently doesn't really enforce type 
 
 # Vector Helper [(Link)](/common_needs/vector_helper.py)
 
+The vector field helper script contains two important classes. The VectorField class stores a grid of vectors which allows for computation and visualization of Jacobian-related values for the field. The VectorFieldGenerator class allows for stochastic creation of VectorField objects using interpolation between randomly chosen "base vectors". Note that the multiprocessing module is used to speed up computation and rendering of these fields.
+
 ## VectorField — Class
 
 ### VectorField.\_\_init\_\_
