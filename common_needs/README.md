@@ -170,4 +170,30 @@ Interpolation between data points is an important tool used in a variety of sett
 
 # Type Helper [(Link)](/common_needs/type_helper.py)
 
+## Defined Function(s)
+
+### isNumeric
+
+- Description: Determine if the provided value is of the allowed numeric type
+
+- Inputs: Any, bool = False
+
+- Outputs: bool
+
+### tolerantlyCompare
+
+- Description: Perform the needed comparison of the values to be within the given threshold
+
+- Inputs: Any, str, Any, Any = 10**-6, bool = False
+
+- Outputs: bool
+
+### isDictionaryWithNumericKeys
+
+- Description: Determine if the keys of the provided dictionary are all numeric
+
+- Inputs: dict, bool = False
+
+- Outputs: bool
+
 # Vector Helper [(Link)](/common_needs/vector_helper.py)
