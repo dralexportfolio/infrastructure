@@ -178,6 +178,30 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 - Outputs: N/A
 
+### ConnectionManager.checkTableName
+
+- Description: Verify that the table is (or isn't) present in the given db file (without checking existence of the db file), returns the list of table names
+
+- Inputs: str = None, bool = True
+
+- Outputs: list
+
+### ConnectionManager.checkColumnName
+
+- Description: Verify that the column name is (or isn't) present in the given table of the given db file (without checking existence of the db file or table), returns a list of column names
+
+- Inputs: str, str = None, bool = True
+
+- Outputs: list
+
+### ConnectionManager.checkRowCount
+
+- Description: Verify that the row count in the given table of the given db file is above the threshold (without checking existence of the db file or table), returns the number of rows
+
+- Inputs: str, int = None
+
+- Outputs: int
+
 ## Defined Constant(s)
 
 ### ALLOWED_COLUMN_TYPES — List
