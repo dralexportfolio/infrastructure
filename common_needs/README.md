@@ -1,10 +1,10 @@
-# Common Needs - General Information
+# Common Needs — General Information
 
 The 'common_needs' repository contains frequently used code which is a shared dependency for multiple projects.
 
 # Color Helper [(Link)](/common_needs/color_helper.py)
 
-## RGB - Class
+## RGB — Class
 
 ### RGB.\_\_init\_\_
 
@@ -48,21 +48,21 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 ## Defined Constants
 
-### ALL_MATPLOTLIB_COLORMAPS - Dictionary
+### ALL_MATPLOTLIB_COLORMAPS — Dictionary
 
 - Description: A dictionary where keys are matplotlib colormap names and values are lists of RGB objects
 
-### ALL_PLOTLY_COLOR_SCALES_BY_TYPE - Dictionary
+### ALL_PLOTLY_COLOR_SCALES_BY_TYPE — Dictionary
 
 - Description: A dictionary (split into scale types) where keys are plotly color scale names and values are lists of RGB objects
 
-### DEFAULT_SPECTRUM - List
+### DEFAULT_SPECTRUM — List
 
 - Description: The default list of RGB objects for use in the customSpectrum function
 
 ## Defined Functions
 
-### customSpectrum - Function
+### customSpectrum
 
 - Description: Compute an RGB object using an interpolation parameter on a list of RGB objects
 
@@ -78,7 +78,7 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
 
-## Spline(ABC) - Class
+## Spline(ABC) — Class
 
 ### Spline.\_\_init\_\_
 
@@ -112,7 +112,7 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 - Outputs: Any
 
-## LinearSpline(Spline) - Class
+## LinearSpline(Spline) — Class
 
 ### LinearSpline.\_\_init\_\_
 
@@ -130,7 +130,7 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 - Outputs: Any
 
-## NaturalCubicSpline(Spline) - Class
+## NaturalCubicSpline(Spline) — Class
 
 ### NaturalCubicSpline.\_\_init\_\_
 
