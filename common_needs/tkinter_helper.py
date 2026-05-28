@@ -141,7 +141,7 @@ def askSaveFilename(allowed_extensions:list = None, title:str = "Please Select A
 ### Define functions which allow for creating frames and canvases ###
 #####################################################################
 def createWindow(width_parameter:Any, height_parameter:Any, title:str, resizable_flag:bool = False) -> Tk:
-	# Create a tkinter frame object with the given parameters
+	# Create a Tkinter frame object with the given parameters
 	# Verify the inputs
 	assert isNumeric(width_parameter, include_numpy_flag = False) == True, "createWindow: Provided value for 'width_parameter' must be a float or int object"
 	assert isNumeric(height_parameter, include_numpy_flag = False) == True, "createWindow: Provided value for 'height_parameter' must be a float or int object"
@@ -189,7 +189,7 @@ def createWindow(width_parameter:Any, height_parameter:Any, title:str, resizable
 	return window_to_return
 
 def createCanvas(used_window:Tk, fill_color:RGB) -> Canvas:
-	# Create a canvas on the associated window
+	# Create a canvas on the associated window with the given parameters
 	# Verify the inputs
 	assert type(used_window) == Tk, "createCanvas: Provided value for 'used_window' must be a Tk object"
 	assert type(fill_color) == RGB, "createCanvas: Provided value for 'fill_color' must be an RGB object"
