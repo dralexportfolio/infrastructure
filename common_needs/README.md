@@ -166,6 +166,8 @@ Interpolation between data points is an important tool used in a variety of sett
 
 # SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
 
+SQL databases are a very useful tool for storing large amounts of data. The SQLite helper script contains the ConnectionManager class (for maintaining a fast connection between Python and the database file) as well as a variety of functions for executing common commands on the database (such as reading and writing data).
+
 ## ConnectionManager — Class
 
 ## Defined Constant(s)
@@ -191,6 +193,70 @@ Interpolation between data points is an important tool used in a variety of sett
 - Inputs: ConnectionManager, str
 
 - Outputs: N/A
+
+### getExistingTables
+
+- Description: Read the list of tables which currently exist in the given db file
+
+- Inputs: ConnectionManager
+
+- Outputs: list
+
+### getColumnNames
+
+- Description: Read the column names from the needed table in the given db file
+
+- Inputs: ConnectionManager, str
+
+- Outputs: list
+
+### getColumnTypes
+
+- Description: Read the column types from the needed table in the given db file
+
+- Inputs: ConnectionManager, str
+
+- Outputs: list
+
+### getRowCount
+
+- Description: Read the number of rows from the needed table in the given db file
+
+- Inputs: ConnectionManager, str
+
+- Outputs: int
+
+### readTable
+
+- Description: Read the entire needed table from the given db file
+
+- Inputs: ConnectionManager, str
+
+- Outputs: dict
+
+### readColumn
+
+- Description: Read the needed column from the given table in the given db file
+
+- Inputs: ConnectionManager, str, str
+
+- Outputs: list
+
+### readRow
+
+- Description: Read the needed row from the given table in the given db file
+
+- Inputs: ConnectionManager, str, int
+
+- Outputs: list
+
+### readEntry
+
+- Description: Read the needed entry at a given row and column from the given table in the given db file
+
+- Inputs: ConnectionManager, str, str, int
+
+- Outputs: Any
 
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
