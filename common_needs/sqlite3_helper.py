@@ -46,6 +46,7 @@ connection_manager_decorator = privacyDecorator(["_active_flag",			# class varia
 class ConnectionManager:
 	### Initialize the class ###
 	def __init__(self, db_path:Union[PosixPath, WindowsPath], max_buffer_size:int = 100):
+		# Create and store a connection to a db file at the provided location, also store a maximum buffer size parameter
 		# Verify the inputs
 		assert type(max_buffer_size) == int, "ConnectionManager::__init__: Provided value for 'max_buffer_size' must be an int object"
 		assert 1 <= max_buffer_size and max_buffer_size <= 1000, "ConnectionManager::__init__: Provided value for 'max_buffer_size' must be >= 1 and <= 1000"
