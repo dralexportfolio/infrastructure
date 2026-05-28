@@ -202,6 +202,86 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 - Outputs: int
 
+### ConnectionManager.getActiveFlag
+
+- Description: Return the active flag
+
+- Inputs: N/A
+
+- Outputs: bool
+
+### ConnectionManager.getBufferSize
+
+- Description: Return the current buffer size
+
+- Inputs: N/A
+
+- Outputs: int
+
+### ConnectionManager.getConnection
+
+- Description: Return the db file connection
+
+- Inputs: N/A
+
+- Outputs: Connection
+
+### ConnectionManager.getCursor
+
+- Description: Return the db file cursor
+
+- Inputs: N/A
+
+- Outputs: Cursor
+
+### ConnectionManager.getDBPath
+
+- Description: Return the db file path
+
+- Inputs: N/A
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+### ConnectionManager.getDBPath
+
+- Description: Return the db file path
+
+- Inputs: N/A
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+### ConnectionManager.getMaxBufferSize
+
+- Description: Return the maximum buffer size
+
+- Inputs: N/A
+
+- Outputs: int
+
+### ConnectionManager.execute
+
+- Description: Execute the given query and handle buffer behavior (if needed), also return the cursor so results can be read
+
+- Inputs: str, bool, list = None
+
+- Outputs: Cursor
+
+### ConnectionManager.commit
+
+- Description: Commit any outstanding changes in the buffer and reset the buffer size
+
+- Inputs: N/A
+
+- Outputs: N/A
+
+### ConnectionManager.close
+
+- Description: Close the connection to the db file after commiting any outstanding changes, also set the active flag to False
+
+- Inputs: N/A
+
+- Outputs: N/A
+
 ## Defined Constant(s)
 
 ### ALLOWED_COLUMN_TYPES — List
