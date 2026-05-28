@@ -172,7 +172,7 @@ Interpolation between data points is an important tool used in a variety of sett
 
 ### ALLOWED_COLUMN_TYPES — List
 
-- Description: A list containing the column types allowed by SQLite3, used by functions in this script to make sure additions to the db file are valid
+- Description: A list containing the column types allowed by SQLite3, used by functions to make sure additions to the db file are valid
 
 ## Defined Function(s)
 
