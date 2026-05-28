@@ -12,14 +12,15 @@ from type_helper import isListWithStringEntries
 #####################################################################
 ### Define a decorator used to make attributes of a class private ###
 #####################################################################
-def privacyDecorator(attribute_names:list, deepcopy_flag:bool = True):
+def privacyDecorator(attribute_names:list, deepcopy_flag:bool = True) -> Any:
+	# Modify the get, set and delete methods of the provided class to make the provided list of attribute names only accessible from inside the class itself
 	### Verify the inputs ###
 	assert isListWithStringEntries(attribute_names, allow_empty_flag = False) == True, "privacyDecorator: Provided value for 'attribute_names' must be a list object with non-empty str objects as entries"
 	assert len(set(attribute_names)) == len(attribute_names), "privacyDecorator: Provided value for 'attribute_names' must be a list of unique entries"
 	assert type(deepcopy_flag) == bool, "privacyDecorator: Provided value for 'deepcopy_flag' must be a bool object"
 
 	### Define the part of the decorator which receives information related to the actual class ###
-	def implementPrivacy(class_to_decorate:type):
+	def implementPrivacy(class_to_decorate:type) -> Any:
 		# Implement the various privacy features needed for getting and setting class values
 		# Verify the inputs
 		assert hasattr(class_to_decorate, "__getattribute__"), "privacyDecorator::implementPrivacy: Provided value for 'class_to_decorate' must have '__getattribute__' as an attribute"
