@@ -1,10 +1,10 @@
-# Board Games - General Information
+# Board Games — General Information
 
 The 'board_games' repository contains the building blocks needed for rendering game boards using beveled polygons.
 
 #  Tiled Boards [(Link)](/board_games/Board.py)
 
-## Board = Class
+## Board — Class
 
 ### Board.\_\_init\_\_
 
