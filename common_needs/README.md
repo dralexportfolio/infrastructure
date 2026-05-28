@@ -450,6 +450,8 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
+The Tkinter script is designed to be a wrapper for making Tkinter easier to use. Right now the main use of this script is to save and load files using dialog boxes, but the long-term plan is to add all the functions needed for easily drawing the canvas objects required for GUI applications.
+
 ## Defined Function(s) — Dialog Boxes
 
 ### askDirectory
@@ -478,7 +480,31 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 ## Defined Function(s) — Frames and Canvases
 
+### createWindow
+
+- Description: Create a Tkinter frame object with the given parameters
+
+- Inputs: Any, Any, str, bool = False
+
+- Outputs: Tk
+
+### createCanvas
+
+- Description: Create a canvas on the associated window with the given parameters
+
+- Inputs: Tk, RGB
+
+- Outputs: Canvas
+
 ## Defined Function(s) — Drawing Objects
+
+### createRectangle
+
+- Description: Create a rectangle object with the given parameters on the given canvas
+
+- Inputs: Canvas, Any, Any, Any, Any, RGB
+
+- Outputs: N/A
 
 # Type Helper [(Link)](/common_needs/type_helper.py)
 
