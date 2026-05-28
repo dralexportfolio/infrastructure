@@ -12,8 +12,8 @@ import matplotlib.pyplot as plt
 ### Set any needed parameters for the equation render ###
 #########################################################
 # Set an optional fixed width and height for the figure
-fixed_width = 12
-fixed_height = None
+MIN_WIDTH = 12
+MIN_HEIGHT = None
 
 # Define the render DPI
 dpi = 300
@@ -51,10 +51,10 @@ bbox = rendered_text.get_window_extent().transformed(fig.dpi_scale_trans.inverte
 # Compute the needed width and height based on the bounding box and provided fixed values
 used_width = bbox.width + 1
 used_height = bbox.height + 0.5
-if fixed_width is not None:
-	used_width = max(used_width, fixed_width)
-if fixed_height is not None:
-	used_height = max(used_height, fixed_height)
+if MIN_WIDTH is not None:
+	used_width = max(used_width, MIN_WIDTH)
+if MIN_HEIGHT is not None:
+	used_height = max(used_height, MIN_HEIGHT)
 # Set the figure size using the computed values
 fig.set_size_inches(used_width, used_height)
 
