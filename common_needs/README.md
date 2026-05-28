@@ -46,7 +46,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Outputs: Tuple[int, int, int]
 
-## Defined Constants
+## Defined Constant(s)
 
 ### ALL_MATPLOTLIB_COLORMAPS — Dictionary
 
@@ -60,7 +60,7 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 - Description: The default list of RGB objects for use in the customSpectrum function
 
-## Defined Functions
+## Defined Function(s)
 
 ### customSpectrum
 
