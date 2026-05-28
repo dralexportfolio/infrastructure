@@ -577,3 +577,45 @@ In addition to a lack of privacy, Python inherently doesn't really enforce type 
 - Outputs: bool
 
 # Vector Helper [(Link)](/common_needs/vector_helper.py)
+
+## VectorField — Class
+
+### VectorField.\_\_init\_\_
+
+- Description: Parse and store the provided x-data and y-data associated with a 2-dimensional vector field of the given size
+
+- Inputs: int, int, ndarry, ndarry
+
+- Outputs: N/A
+
+### VectorField.applyAffineTransformation
+
+- Description: Apply an affine transformation to each vector in the field
+
+- Inputs: Any, Any, Any, Any, Any = 0, Any = 0
+
+- Outputs: N/A
+
+### VectorField.plotVectorField
+
+- Description: Save and/or show a requested plot of the vector field using Matplotlib
+
+- Inputs: int, str, bool = True, bool = False
+
+- Outputs: N/A
+
+### VectorField.computeDerivativeInfo
+
+- Description: Compute all derivative-related values for the vector field
+
+- Inputs: N/A
+
+- Outputs: N/A
+
+### VectorField.renderDerivativeInfo
+
+- Description: Render the needed PCA combination of derivative-related values of the vector field, return the resulting PIL image object
+
+- Inputs: bool, bool, bool, bool = True, bool = False
+
+- Outputs: Image.Image
