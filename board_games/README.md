@@ -56,7 +56,7 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 # Beveled Polygons [(Link)](/board_games/Polygon.py)
 
-## Polygon - Class
+## Polygon — Class
 
 ### Polygon.\_\_init\_\_
 
@@ -132,38 +132,38 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 ## Defined Constants
 
-### SQUARE_1x1 - Polygon
+### SQUARE_1x1 — Polygon
 
 - Description: 
 
-### TRIANGLE_1x1_NE - Polygon
+### TRIANGLE_1x1_NE — Polygon
 
 - Description: 
 
-### TRIANGLE_1x1_NW - Polygon
+### TRIANGLE_1x1_NW — Polygon
 
 - Description: 
 
-### TRIANGLE_1x1_SE - Polygon
+### TRIANGLE_1x1_SE — Polygon
 
 - Description: 
 
-### TRIANGLE_1x1_SW - Polygon
+### TRIANGLE_1x1_SW — Polygon
 
 - Description: 
 
-### HEXAGON_2x3 - Polygon
+### HEXAGON_2x3 — Polygon
 
 - Description: 
 
-### HEXAGON_3x2 - Polygon
+### HEXAGON_3x2 — Polygon
 
 - Description: 
 
-### HEXAGON_REGULAR_TALL - Polygon
+### HEXAGON_REGULAR_TALL — Polygon
 
 - Description: 
 
-### HEXAGON_REGULAR_WIDE - Polygon
+### HEXAGON_REGULAR_WIDE — Polygon
 
 - Description: 
