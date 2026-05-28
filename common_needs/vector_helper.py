@@ -176,6 +176,7 @@ vector_field_decorator = privacyDecorator(["_all_curls",							# class variables
 class VectorField:
 	### Initialize the class ###
 	def __init__(self, n_rows:int, n_cols:int, all_vectors_x:ndarry, all_vectors_y:ndarry):
+		# Parse and store the provided x-data and y-data associated with a 2-dimensional vector field of the given size
 		# Verify the inputs
 		# Row and column count
 		assert type(n_rows) == int, "VectorField::__init__: Provided value for 'n_rows' must be an int object"
@@ -247,7 +248,7 @@ class VectorField:
 
 	### Define a function for plotting the vector field ###
 	def plotVectorField(self, gap_size:int, plot_type:str, show_flag:bool = True, save_flag:bool = False):
-		# Create a plot of the vector field using matplotlib
+		# Save and/or show a requested plot of the vector field using Matplotlib
 		# Verify the inputs
 		# Gap size
 		assert type(gap_size) == int, "VectorField::plotVectorField: Provided value for 'gap_size' must be an int object"
@@ -358,7 +359,7 @@ class VectorField:
 		self._derivatives_computed_flag = True
 
 	def renderDerivativeInfo(self, curl_flag:bool, divergence_flag:bool, jacobian_flag:bool, show_flag:bool = True, save_flag:bool = False) -> Image.Image:
-		# Render the needed combination of derivative-related values of the vector field, return the resulting PIL image object
+		# Render the needed PCA combination of derivative-related values of the vector field, return the resulting PIL image object
 		# Only proceed if derivative-related values have been computed
 		assert self._derivatives_computed_flag == True, "VectorField::renderDerivativeInfo: Only able to plot derivative-related values once they have been generated"
 
