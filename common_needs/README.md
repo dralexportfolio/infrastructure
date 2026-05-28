@@ -4,6 +4,8 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 # Color Helper [(Link)](/common_needs/color_helper.py)
 
+Various modules in Python (e.g. Matplotlib and Plotly) use different conventions for how RGB colors are handled. The main idea of the color helper script is that it allows for easy conversion between these conventions. In addition, the color maps of Matplotlib and color scales of Plotly are easily accessible from this script in the form of this RGB format conversion object.
+
 ## RGB — Class
 
 ### RGB.\_\_init\_\_
