@@ -72,6 +72,8 @@ The 'common_needs' repository contains frequently used code which is a shared de
 
 # LaTeX Helper [(Link)](/common_needs/latex_helper.py)
 
+This script runs in its entirety upon opening. The idea is that it (1) lets the user open a .txt file containing an equation written in LaTeX, (2) renders that equation using Matplotlib, (3) lets the user select a location to which the render should be saved, and (4) saves the rendered equation to a .png file.
+
 # Privacy Helper [(Link)](/common_needs/privacy_helper.py)
 
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
