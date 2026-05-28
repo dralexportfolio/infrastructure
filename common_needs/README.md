@@ -80,6 +80,16 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 As far as programming languages go, Python leaves much to be desired in terms of the concepts of public and private class attributes. The privacy helper script defines a class decorator which allows the user to specify attributes (both variables and functions) which should be accessible only from within the class itself. In addition, the ability for said class to be deep-copied can be controlled via a boolean passed to the decorator.
 
+## Defined Function(s)
+
+### privacyDecorator
+
+- Description: Modify the get, set and delete methods of the provided class to make the provided list of attribute names only accessible from inside the class itself
+
+- Inputs: list, bool = True
+
+- Outputs: Any
+
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
 
 Interpolation between data points is an important tool used in a variety of settings. The spline helper script defines an abstract Spline class with basic infrastructure required for various types of interpolation. The file also contains linear and natural cubic splines built upon this abstract class but in principle other forms of interpolation could be built as well.
