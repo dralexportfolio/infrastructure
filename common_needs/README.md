@@ -78,7 +78,7 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 # Privacy Helper [(Link)](/common_needs/privacy_helper.py)
 
-As far as programming languages go, Python leaves much to be desired in terms of the concepts of public and private class attributes. The privacy helper script defines a class decorator which allows the user to specify attributes (both variables and functions) which should be accessible only from within the class itself. In addition, the ability for said class to be deep-copied can be controlled via a boolean passed to the decorator.
+As far as programming languages go, Python leaves much to be desired in terms of the concepts of public and private class attributes. The privacy helper script defines a class decorator which allows the user to specify attributes (both variables and functions) which should be accessible only from within the class itself. In addition, the ability for said class to be deep-copied can be controlled via a boolean which is passed to the decorator upon initialization of the class.
 
 ## Defined Function(s)
 
