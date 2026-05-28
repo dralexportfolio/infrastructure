@@ -459,7 +459,7 @@ def readEntry(connection_manager:ConnectionManager, table_name:str, column_name:
 ### Define functions for writing to a db file at the given location ###
 #######################################################################
 def appendColumn(connection_manager:ConnectionManager, table_name:str, column_name:str, column_type:str, new_column:list = None):
-	# Add a new empty column to the right of an existing table in the given db file
+	# Add a new empty column to the right of an existing table in the given db file, populate it if new column is provided
 	# Verify the provided connection manager input
 	assert type(connection_manager) == ConnectionManager, "appendColumn: Provided value for 'connection_manager' must be a ConnectionManager object"
 	assert connection_manager.getActiveFlag() == True, "appendColumn: Provided value for 'connection_manager' must represent an active connection to a db file"
@@ -495,7 +495,7 @@ def appendColumn(connection_manager:ConnectionManager, table_name:str, column_na
 			connection_manager.execute(query = replace_entry_query, fill_values = [new_column[row_index]], iterate_flag = True)
 	
 def appendRow(connection_manager:ConnectionManager, table_name:str, new_row:list = None):
-	# Add a new empty row to the bottom of an existing table in the given db file
+	# Add a new empty row to the bottom of an existing table in the given db file, populate it if new row is provided
 	# Verify the provided connection manager input
 	assert type(connection_manager) == ConnectionManager, "appendRow: Provided value for 'connection_manager' must be a ConnectionManager object"
 	assert connection_manager.getActiveFlag() == True, "appendRow: Provided value for 'connection_manager' must represent an active connection to a db file"
