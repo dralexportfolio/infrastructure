@@ -646,7 +646,7 @@ def replaceEntry(connection_manager:ConnectionManager, table_name:str, column_na
 	connection_manager.execute(query = replace_entry_query, fill_values = [new_entry], iterate_flag= True)
 	
 def swapRows(connection_manager:ConnectionManager, table_name:str, row_index_1:int, row_index_2:int):
-	# Swap two existing rows with each other's values in an existing table in the given db file
+	# Swap two existing rows with each others' values in an existing table in the given db file
 	# Verify the provided connection manager input
 	assert type(connection_manager) == ConnectionManager, "swapRows: Provided value for 'connection_manager' must be a ConnectionManager object"
 	assert connection_manager.getActiveFlag() == True, "swapRows: Provided value for 'connection_manager' must represent an active connection to a db file"
