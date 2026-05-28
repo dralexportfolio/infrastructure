@@ -170,6 +170,14 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 ## ConnectionManager — Class
 
+### ConnectionManager.\_\_init\_\_
+
+- Description: Create and store a connection to a db file at the provided location, also store a maximum buffer size parameter
+
+- Inputs: Union[PosixPath, WindowsPath], int = 100
+
+- Outputs: N/A
+
 ## Defined Constant(s)
 
 ### ALLOWED_COLUMN_TYPES — List
