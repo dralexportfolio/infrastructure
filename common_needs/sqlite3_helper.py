@@ -219,9 +219,9 @@ class ConnectionManager:
 			self._db_connection.commit()
 			self._buffer_size = 0
 
-	### Define function to close the
+	### Define function to close the connection ###
 	def close(self):
-		# Close the connection to the db file after commiting any outstanding changes, also set the active flag to False
+		# Close the connection to the db file after commiting any outstanding changes, also set the active flag of the class to False
 		# Only proceed if the connection is active
 		assert self._active_flag == True, "ConnectionManager::close: Only able to close the connection when the connection is active"
 
