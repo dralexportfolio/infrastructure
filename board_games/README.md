@@ -6,6 +6,8 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 ## Board — Class
 
+The idea of the Board class is that it takes lists of polygons and associated locations as input and outputs the result into a single rendered image. Note that the bevel, sun and color settings can be adjusted for each polygon in the board as defined for the Polygon class seen below.
+
 ### Board.\_\_init\_\_
 
 - Description: 
