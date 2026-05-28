@@ -450,6 +450,36 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
+## Defined Function(s) — Dialog Boxes
+
+### askDirectory
+
+- Description: Create a pathlib object referring to an existing local directory (return None if none selected)
+
+- Inputs: str = "Please Select A Directory To Open"
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+### askOpenFilename
+
+- Description: Create a pathlib object referring to an existing local file (return None if none selected)
+
+- Inputs: list = None, str = "Please Select A File To Open"
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+### askSaveFilename
+
+- Description: Create a pathlib object referring to a new local file (return None if none selected)
+
+- Inputs: list = None, str = "Please Select A Save Destination"
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+## Defined Function(s) — Frames and Canvases
+
+## Defined Function(s) — Drawing Objects
+
 # Type Helper [(Link)](/common_needs/type_helper.py)
 
 In addition to a lack of privacy, Python inherently doesn't really enforce type checking (and instead treats provided argument types as suggestions). There are a variety of common solutions for this problem, but for myself I simply use the type helper script as a shortcut to check types I frequently use in my project.
