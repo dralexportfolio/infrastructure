@@ -170,7 +170,7 @@ Interpolation between data points is an important tool used in a variety of sett
 
 # Type Helper [(Link)](/common_needs/type_helper.py)
 
-In addition to a lack of privacy, Python inherently doesn't really enforce type checking (and instead treats provided argument types as suggestions). There are a variety of common solutions for this problem, but for myself I simply wanted a shortcut to check types I frequently use in my projects; the type helper script contains functions designed with this goal in mind.
+In addition to a lack of privacy, Python inherently doesn't really enforce type checking (and instead treats provided argument types as suggestions). There are a variety of common solutions for this problem, but for myself I simply use the type helper script as a shortcut to check types I frequently use in my project.
 
 ## Defined Function(s)
 
