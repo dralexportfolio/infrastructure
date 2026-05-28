@@ -530,6 +530,7 @@ class VectorFieldGenerator:
 
 	### Initialize the class ###
 	def __init__(self, n_rows:int, n_cols:int, **kwargs):
+		# Create a grid of the needed size and store the provided vector field generation parameters
 		# Verify the inputs
 		assert type(n_rows) == int, "VectorFieldGenerator::__init__: Provided value for 'n_rows' must be an int object"
 		assert 100 <= n_rows and n_rows <= 5000, "VectorFieldGenerator::__init__: Provided value for 'n_rows' must be >= 100 and <= 5000"
