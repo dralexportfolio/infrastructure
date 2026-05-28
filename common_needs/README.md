@@ -80,6 +80,8 @@ This script runs in its entirety upon opening. The idea is that it (1) lets the 
 
 # Spline Helper [(Link)](/common_needs/spline_helper.py)
 
+Interpolation between data points is an important tool used in a variety of settings. The spline helper script defines an abstract Spline class with basic infrastructure required for various types of interpolation. The file also contains linear and natural cubic splines built upon this abstract class but in principle other forms of interpolation could be built as well.
+
 ## Spline(ABC) — Class
 
 ### Spline.\_\_init\_\_
