@@ -166,6 +166,32 @@ Interpolation between data points is an important tool used in a variety of sett
 
 # SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
 
+## ConnectionManager — Class
+
+## Defined Constant(s)
+
+### ALLOWED_COLUMN_TYPES — List
+
+- Description: A list containing the column types allowed by SQLite3, used by functions in this script to make sure additions to the db file are valid
+
+## Defined Function(s)
+
+### addTable
+
+- Description: Add a table to the given db file (or replaces an existing table with an empty one if needed)
+
+- Inputs: ConnectionManager, str, list, list, bool = True
+
+- Outputs: N/A
+
+### deleteTable
+
+- Description: Delete an existing table from the given db file
+
+- Inputs: ConnectionManager, str
+
+- Outputs: N/A
+
 # Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
 
 # Type Helper [(Link)](/common_needs/type_helper.py)
