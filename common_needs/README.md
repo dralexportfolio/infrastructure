@@ -170,11 +170,13 @@ Interpolation between data points is an important tool used in a variety of sett
 
 # Type Helper [(Link)](/common_needs/type_helper.py)
 
+In addition to a lack of privacy, Python inherently doesn't really enforce type checking (and instead treats provided argument types as suggestions). There are a variety of common solutions for this problem, but for myself I simply wanted a shortcut to check types I frequently use in my projects; the type helper script contains functions designed with this goal in mind.
+
 ## Defined Function(s)
 
 ### isNumeric
 
-- Description: Determine if the provided value is of the allowed numeric type
+- Description: Determine if the provided value is of the allowed numeric type (including numpy if needed)
 
 - Inputs: Any, bool = False
 
@@ -182,7 +184,7 @@ Interpolation between data points is an important tool used in a variety of sett
 
 ### tolerantlyCompare
 
-- Description: Perform the needed comparison of the values to be within the given threshold
+- Description: Perform the needed comparison of the values to be within the given threshold (including numpy if needed)
 
 - Inputs: Any, str, Any, Any = 10**-6, bool = False
 
@@ -190,9 +192,105 @@ Interpolation between data points is an important tool used in a variety of sett
 
 ### isDictionaryWithNumericKeys
 
-- Description: Determine if the keys of the provided dictionary are all numeric
+- Description: Determine if the keys of the provided dictionary are all numeric (including numpy if needed)
 
 - Inputs: dict, bool = False
+
+- Outputs: bool
+
+### isDictionaryWithNumericValues
+
+- Description: Determine if the values of the provided dictionary are all numeric (including numpy if needed)
+
+- Inputs: dict, bool = False
+
+- Outputs: bool
+
+### isDictionaryWithStringKeys
+
+- Description: Determine if the keys of the provided dictionary are all strings (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isDictionaryWithStringValues
+
+- Description: Determine if the values of the provided dictionary are all strings (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isDictionaryWithTupleKeys
+
+- Description: Determine if the keys of the provided dictionary are all tuples (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isDictionaryWithTupleValues
+
+- Description: Determine if the values of the provided dictionary are all tuples (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isDictionaryWithListValues
+
+- Description: Determine if the values of the provided dictionary are all lists (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isDictionaryWithListValues
+
+- Description: Determine if the values of the provided dictionary are all dictionaries (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isListWithNumericEntries
+
+- Description: Determine if the entries of the provided list are all numeric (including numpy if needed)
+
+- Inputs: dict, bool = False
+
+- Outputs: bool
+
+### isListWithStringEntries
+
+- Description: Determine if the entries of the provided list are all strings (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isListWithTupleEntries
+
+- Description: Determine if the entries of the provided list are all tuples (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isListWithListEntries
+
+- Description: Determine if the entries of the provided list are all lists (non-empty if needed)
+
+- Inputs: dict, bool = True
+
+- Outputs: bool
+
+### isListWithDictionaryEntries
+
+- Description: Determine if the entries of the provided list are all dictionaries (non-empty if needed)
+
+- Inputs: dict, bool = True
 
 - Outputs: bool
 
