@@ -183,7 +183,7 @@ class ConnectionManager:
 
 	### Define function for executing provided queries ###
 	def execute(self, query:str, iterate_flag:bool, fill_values:list = None) -> Cursor:
-		# Execute the given query and handle buffer behavior (if needed)
+		# Execute the given query and handle buffer behavior (if needed), also return the cursor so results can be read
 		# Only proceed if the connection is active
 		assert self._active_flag == True, "ConnectionManager::execute: Only able to commit changes to the db file when the connection is active"
 
@@ -221,7 +221,7 @@ class ConnectionManager:
 
 	### Define function to close the
 	def close(self):
-		# Close the connection to the db file after commiting any outstanding changes
+		# Close the connection to the db file after commiting any outstanding changes, also set the active flag to False
 		# Only proceed if the connection is active
 		assert self._active_flag == True, "ConnectionManager::close: Only able to close the connection when the connection is active"
 
