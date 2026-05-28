@@ -276,7 +276,7 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 ### ConnectionManager.close
 
-- Description: Close the connection to the db file after commiting any outstanding changes, also set the active flag to False
+- Description: Close the connection to the db file after commiting any outstanding changes, also set the active flag of the class to False
 
 - Inputs: N/A
 
