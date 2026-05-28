@@ -13,7 +13,7 @@ from numpy import float16, float32, float64, int8, int16, int32, int64
 ############################################################################
 # Define a function for verifying if a value is numeric
 def isNumeric(value_to_check:Any, include_numpy_flag:bool = False) -> bool:
-	# Determine if the provided value is of the allowed numeric type
+	# Determine if the provided value is of the allowed numeric type (including numpy if needed)
 	# Verify the inputs
 	assert type(include_numpy_flag) == bool, "isNumeric: Provided value for 'include_numpy_flag' must be a bool object"
 
@@ -33,7 +33,7 @@ def isNumeric(value_to_check:Any, include_numpy_flag:bool = False) -> bool:
 ### Define a helper function for comparing values within a rounding threshold ###
 #################################################################################
 def tolerantlyCompare(value_1:Any, operator:str, value_2:Any, threshold:Any = 10**-6, include_numpy_flag:bool = False) -> bool:
-	# Perform the needed comparison of the values to be within the given threshold
+	# Perform the needed comparison of the values to be within the given threshold (including numpy if needed)
 	# Verify that relevant inputs are numeric
 	message_suffix = "a float or int object" if include_numpy_flag == False else "numeric"
 	assert isNumeric(value_1, include_numpy_flag = include_numpy_flag) == True, "tolerantlyCompare: Provided value for 'value_1' must be " + message_suffix
@@ -64,7 +64,7 @@ def tolerantlyCompare(value_1:Any, operator:str, value_2:Any, threshold:Any = 10
 #########################################################################################
 # Numeric types
 def isDictionaryWithNumericKeys(dict_to_check:dict, include_numpy_flag:bool = False) -> bool:
-	# Determine if the keys of the provided dictionary are all numeric
+	# Determine if the keys of the provided dictionary are all numeric (including numpy if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithNumericKeys: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -77,7 +77,7 @@ def isDictionaryWithNumericKeys(dict_to_check:dict, include_numpy_flag:bool = Fa
 	return True
 	
 def isDictionaryWithNumericValues(dict_to_check:dict, include_numpy_flag:bool = False) -> bool:
-	# Determine if the values of the provided dictionary are all numeric
+	# Determine if the values of the provided dictionary are all numeric (including numpy if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithNumericValues: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -91,7 +91,7 @@ def isDictionaryWithNumericValues(dict_to_check:dict, include_numpy_flag:bool = 
 
 # String type
 def isDictionaryWithStringKeys(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the keys of the provided dictionary are all strings
+	# Determine if the keys of the provided dictionary are all strings (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithStringKeys: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -106,7 +106,7 @@ def isDictionaryWithStringKeys(dict_to_check:dict, allow_empty_flag:bool = True)
 	return True
 	
 def isDictionaryWithStringValues(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the values of the provided dictionary are all strings
+	# Determine if the values of the provided dictionary are all strings (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithStringValues: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -122,7 +122,7 @@ def isDictionaryWithStringValues(dict_to_check:dict, allow_empty_flag:bool = Tru
 
 # Tuple type
 def isDictionaryWithTupleKeys(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the keys of the provided dictionary are all tuples
+	# Determine if the keys of the provided dictionary are all tuples (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithTupleKeys: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -137,7 +137,7 @@ def isDictionaryWithTupleKeys(dict_to_check:dict, allow_empty_flag:bool = True) 
 	return True
 
 def isDictionaryWithTupleValues(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the values of the provided dictionary are all tuples
+	# Determine if the values of the provided dictionary are all tuples (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithTupleValues: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -153,7 +153,7 @@ def isDictionaryWithTupleValues(dict_to_check:dict, allow_empty_flag:bool = True
 
 # List type
 def isDictionaryWithListValues(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the values of the provided dictionary are all lists
+	# Determine if the values of the provided dictionary are all lists (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithListValues: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -169,7 +169,7 @@ def isDictionaryWithListValues(dict_to_check:dict, allow_empty_flag:bool = True)
 
 # Dictionary type
 def isDictionaryWithDictionaryValues(dict_to_check:dict, allow_empty_flag:bool = True) -> bool:
-	# Determine if the values of the provided dictionary are all dictionaries
+	# Determine if the values of the provided dictionary are all dictionaries (non-empty if needed)
 	# Verify the inputs
 	assert type(dict_to_check) == dict, "isDictionaryWithDictionary: Provided value for 'dict_to_check' must be a dict object"
 	
@@ -183,12 +183,13 @@ def isDictionaryWithDictionaryValues(dict_to_check:dict, allow_empty_flag:bool =
 	# Return True because break didn't occur
 	return True
 
+
 ##################################################################################
 ### Define functions for verifying that lists have entries of the needed types ###
 ##################################################################################
 # Numeric types
 def isListWithNumericEntries(list_to_check:list, include_numpy_flag:bool = False) -> bool:
-	# Determine if the entries of the provided list are all numeric
+	# Determine if the entries of the provided list are all numeric (including numpy if needed)
 	# Verify the inputs
 	assert type(list_to_check) == list, "isListWithNumericEntries: Provided value for 'list_to_check' must be a list object"
 	
@@ -202,7 +203,7 @@ def isListWithNumericEntries(list_to_check:list, include_numpy_flag:bool = False
 	
 # String type
 def isListWithStringEntries(list_to_check:list, allow_empty_flag:bool = True) -> bool:
-	# Determine if the entries of the provided list are all strings
+	# Determine if the entries of the provided list are all strings (non-empty if needed)
 	# Verify the inputs
 	assert type(list_to_check) == list, "isListWithStringEntries: Provided value for 'list_to_check' must be a list object"
 	
@@ -218,7 +219,7 @@ def isListWithStringEntries(list_to_check:list, allow_empty_flag:bool = True) ->
 	
 # Tuple type
 def isListWithTupleEntries(list_to_check:list, allow_empty_flag:bool = True) -> bool:
-	# Determine if the entries of the provided list are all tuples
+	# Determine if the entries of the provided list are all tuples (non-empty if needed)
 	# Verify the inputs
 	assert type(list_to_check) == list, "isListWithTupleEntries: Provided value for 'list_to_check' must be a list object"
 	
@@ -234,7 +235,7 @@ def isListWithTupleEntries(list_to_check:list, allow_empty_flag:bool = True) -> 
 	
 # List type
 def isListWithListEntries(list_to_check:list, allow_empty_flag:bool = True) -> bool:
-	# Determine if the entries of the provided list are all lists
+	# Determine if the entries of the provided list are all lists (non-empty if needed)
 	# Verify the inputs
 	assert type(list_to_check) == list, "isListWithListEntries: Provided value for 'list_to_check' must be a list object"
 	
@@ -250,7 +251,7 @@ def isListWithListEntries(list_to_check:list, allow_empty_flag:bool = True) -> b
 	
 # Dictionary type
 def isListWithDictionaryEntries(list_to_check:list, allow_empty_flag:bool = True) -> bool:
-	# Determine if the entries of the provided list are all dictionaries
+	# Determine if the entries of the provided list are all dictionaries (non-empty if needed)
 	# Verify the inputs
 	assert type(list_to_check) == list, "isListWithDictionaryEntries: Provided value for 'list_to_check' must be a list object"
 	
