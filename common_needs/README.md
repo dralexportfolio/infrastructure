@@ -74,7 +74,7 @@ Various modules in Python (e.g. Matplotlib and Plotly) use different conventions
 
 # LaTeX Helper [(Link)](/common_needs/latex_helper.py)
 
-This script runs in its entirety upon opening. The idea is that it (1) lets the user open a .txt file containing an equation written in LaTeX, (2) renders that equation using Matplotlib, (3) lets the user select a location to which the render should be saved, and (4) saves the rendered equation to a .png file. Note that only a single equation should be defined in each .txt file provided to the script. In addition, the MIN_WIDTH and MIN_HEIGHT parameters can be set in the .py file as lower bounds (in inches) on the render's dimensions; if not provided then the dimensions will be automatically selected by Matplitlib.
+This script runs in its entirety upon opening. The idea is that it (1) lets the user open a .txt file containing an equation written in LaTeX, (2) renders that equation using Matplotlib, (3) lets the user select a location to which the render should be saved, and (4) saves the rendered equation to a .png file. Note that only a single equation should be defined in each .txt file provided to the script. In addition, the MIN_WIDTH and MIN_HEIGHT parameters can be set in the .py file as lower bounds (in inches) on the render's dimensions; if not provided then the dimensions will be automatically selected.
 
 # Privacy Helper [(Link)](/common_needs/privacy_helper.py)
 
