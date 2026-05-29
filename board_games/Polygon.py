@@ -63,6 +63,7 @@ polygon_decorator = privacyDecorator(["_bevel_attitude"					# class variables
 class Polygon:
 	### Initialize the class ###
 	def __init__(self, n_vertices:int, x_value_per_vertex:list, y_value_per_vertex:list):
+		# Process the provided vertex location lists and make sure they define a valid polygon shape
 		# Verify and store the inputs
 		self._processInputs(n_vertices = n_vertices, x_value_per_vertex = x_value_per_vertex, y_value_per_vertex = y_value_per_vertex)
 
