@@ -30,6 +30,34 @@ The 'dimensional_analysis' repository contains code for principal component anal
 
 - Description: A list giving the column types in the table which stores the input values
 
+## Defined Constant(s) — Distances Used
+
+### TABLE_NAME_DISTANCES_USED — String
+
+- Description: A string giving the name of the table which stores the distance values
+
+### COLUMN_NAMES_DISTANCES_USED — List
+
+- Description: A list giving the column names in the table which stores the distance values
+
+### COLUMN_TYPES_DISTANCES_USED — List
+
+- Description: A list giving the column types in the table which stores the distance values
+
+## Defined Constant(s) — Raw Data Array
+
+### TABLE_NAME_RAW_DATA_ARRAY — String
+
+- Description: A string giving the name of the table which stores the raw data array
+
+### COLUMN_NAMES_FUNCTION_RAW_DATA_ARRAY — List (Of Variable Size)
+
+- Description: A list giving the column names in the table which stores the raw data array
+
+### COLUMN_TYPES_FUNCTION_RAW_DATA_ARRAY — List (Of Variable Size)
+
+- Description: A list giving the column types in the table which stores the raw data array
+
 ## Defined Function(s)
 
 ### generateDimensionDatabase
