@@ -58,12 +58,72 @@ The 'dimensional_analysis' repository contains code for principal component anal
 
 - Description: A list giving the column types in the table which stores the raw data array
 
+## Defined Constant(s) — Projected Data Array
+
+### TABLE_NAME_PROJECTED_DATA_ARRAY — String
+
+- Description: A string giving the name of the table which stores the projected data array
+
+### COLUMN_NAMES_FUNCTION_PROJECTED_DATA_ARRAY — List (Of Variable Size)
+
+- Description: A list giving the column names in the table which stores the projected data array
+
+### COLUMN_TYPES_FUNCTION_PROJECTED_DATA_ARRAY — List (Of Variable Size)
+
+- Description: A list giving the column types in the table which stores the projected data array
+
+## Defined Constant(s) — Cumulative Percent Variances
+
+### TABLE_NAME_FUNCTION_CUMULATIVE_PERCENT_VARIANCES — String
+
+- Description: A string giving the name of the table which stores the cumulative percent variances
+
+### COLUMN_NAMES_FUNCTION_CUMULATIVE_PERCENT_VARIANCES — List (Of Variable Size)
+
+- Description: A list giving the column names in the table which stores the cumulative percent variances
+
+### COLUMN_TYPES_FUNCTION_CUMULATIVE_PERCENT_VARIANCES — List (Of Variable Size)
+
+- Description: A list giving the column types in the table which stores the cumulative percent variances
+
 ## Defined Function(s)
 
 ### generateDimensionDatabase
 
-- Description: Compute information relevant to PCA analysis on the given raw data using the provided settings
+- Description: Use PCA to compute the information for estimating pointwise dimension and write it to a db file, return the used db file path
 
-- Inputs: ndarray, bool = False, ndarray = None, ndarray = None
+- Inputs: ndarray, Any, Any, int = 1
+
+- Outputs: Union[PosixPath, WindowsPath]
+
+### verifyDimensionDatabase
+
+- Description: Verify that the provided db file path represents a valid dimension database (at least as far as table names, column names, column types and row counts)
+
+- Inputs: Union[PosixPath, WindowsPath]
+
+- Outputs: N/A
+
+### estimatePointwiseDimension
+
+- Description: Compute the pointwise dimension for each requested point the data stored in the pre-computed db file
+
+- Inputs: Union[PosixPath, WindowsPath], Any, Any, list = None
 
 - Outputs: dict
+
+### plotDimensionEstimateOfPoint
+
+- Description: Save and/or show a plot of the estimated dimension for the given point
+
+- Inputs: Union[PosixPath, WindowsPath], int, Any, Any, Any = 0, Any = 100, int = 100, str = "matplotlib", bool = False, bool = True, bool = False
+
+- Outputs: N/A
+
+### plotDimensionEstimateOfSet
+
+- Description: Save and/or show a scatter plot representing the pointwise dimension estimates
+
+- Inputs: Union[PosixPath, WindowsPath], Any, Any, str, str = "matplotlib", bool = False, bool = True, bool = False
+
+- Outputs: N/A
