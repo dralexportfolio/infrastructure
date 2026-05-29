@@ -18,6 +18,8 @@ Principal component analysis (PCA) is a powerful tool for "compressing" high dim
 
 # Persistent Dimension Estimation [(Link)](/dimensional_analysis/persistent_dimension.py)
 
+By weighting contributions based on proximity, it is possible to use PCA to estimate the local dimension around points in a high dimensional data set. By varying the strengths of these contributions and tracking the changes to estimated dimension one gets the novel "persistent" dimension estimation algorithm contained in this script.
+
 ## Defined Constant(s) — Input Settings
 
 ### TABLE_NAME_INPUT_SETTINGS — String
