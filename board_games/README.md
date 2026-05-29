@@ -138,36 +138,36 @@ The Polygon class takes as input lists of x-values and y-values and assembles th
 
 ### SQUARE_1x1 — Polygon
 
-- Description: A square filling the area given by [0, 1]x[0, 1]
+- Description: A square filling the area given by [0,1]x[0,1]
 
 ### TRIANGLE_1x1_NE — Polygon
 
-- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the northeast corner
+- Description: A triangle contained the area given by [0,1]x[0,1] with hypotenuse opposite the northeast corner
 
 ### TRIANGLE_1x1_NW — Polygon
 
-- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the northwest corner
+- Description: A triangle contained the area given by [0,1]x[0,1] with hypotenuse opposite the northwest corner
 
 ### TRIANGLE_1x1_SE — Polygon
 
-- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the southeast corner
+- Description: A triangle contained the area given by [0,1]x[0,1] with hypotenuse opposite the southeast corner
 
 ### TRIANGLE_1x1_SW — Polygon
 
-- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the southwest corner
+- Description: A triangle contained the area given by [0,1]x[0,1] with hypotenuse opposite the southwest corner
 
 ### HEXAGON_2x3 — Polygon
 
-- Description: A non-regulat contained the area between 0 and 1 on the x-axis and 0 y-axis
+- Description: A non-regular hexagon contained the area given by [0,2]x[0,3]
 
 ### HEXAGON_3x2 — Polygon
 
-- Description: 
+- Description: A non-regular hexagon contained the area given by [0,3]x[0,2]
 
 ### HEXAGON_REGULAR_TALL — Polygon
 
-- Description: 
+- Description: A regular hexagon with a vertex at (0,0) oriented to be as tall as possible
 
 ### HEXAGON_REGULAR_WIDE — Polygon
 
-- Description: 
+- Description: A regular hexagon with a vertex at (0,0) oriented to be as wide as possible
