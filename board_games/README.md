@@ -64,101 +64,101 @@ The Polygon class takes as input lists of x-values and y-values and assembles th
 
 ### Polygon.\_\_init\_\_
 
-- Description: 
+- Description: Process the provided vertex location lists and make sure they define a valid polygon shape
 
-- Inputs: 
+- Inputs: int, list, list
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.rotate
 
-- Description: 
+- Description: Rotate the vertices the given number of degrees about the given center point
 
-- Inputs: 
+- Inputs: Any, Any = 0, Any = 0
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.scale
 
-- Description: 
+- Description: Scale the vertices by the given factor about the given center point
 
-- Inputs: 
+- Inputs: Any, Any = 0, Any = 0
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.closeFigure
 
-- Description: 
+- Description: Have matplotlib close the current render figure to save on memory and update the flags accordingly
 
-- Inputs: 
+- Inputs: N/A
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.preprocessBevelInfo
 
-- Description: 
+- Description: Preprocess all information related to the bevel
 
-- Inputs: 
+- Inputs: Any, Any
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.preprocessSunInfo
 
-- Description: 
+- Description: Preprocess all information related to the sun
 
-- Inputs: 
+- Inputs: Any, Any
 
-- Outputs: 
+- Outputs: N/A
 
 ### Polygon.computeRenderInfo
 
-- Description: 
+- Description: Return a dictionary of values relevant to the rendering of the polygon (accounting for an optional shift)
 
-- Inputs: 
+- Inputs: Any = 0, Any = 1, RGB = RGB((255, 255, 255)), Any = 0, Any = 0
 
-- Outputs: 
+- Outputs: dict
 
 ### Polygon.render
 
-- Description: 
+- Description: Return a PIL image render of the polygon with the preprocessed settings
 
-- Inputs: 
+- Inputs: int, Any = 0, Any = 1, RGB = RGB((255, 255, 255))
 
-- Outputs: 
+- Outputs: Image.Image
 
 ### Polygon.getInfo
 
-- Description: 
+- Description: Return a dictionary of information relevant to this polygon
 
-- Inputs: 
+- Inputs: N/A
 
-- Outputs: 
+- Outputs: dict
 
 ## Defined Constant(s)
 
 ### SQUARE_1x1 — Polygon
 
-- Description: 
+- Description: A square filling the area given by [0, 1]x[0, 1]
 
 ### TRIANGLE_1x1_NE — Polygon
 
-- Description: 
+- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the northeast corner
 
 ### TRIANGLE_1x1_NW — Polygon
 
-- Description: 
+- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the northwest corner
 
 ### TRIANGLE_1x1_SE — Polygon
 
-- Description: 
+- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the southeast corner
 
 ### TRIANGLE_1x1_SW — Polygon
 
-- Description: 
+- Description: A triangle contained the area between 0 and 1 on the x-axis and y-axis with hypotenuse opposite the southwest corner
 
 ### HEXAGON_2x3 — Polygon
 
-- Description: 
+- Description: A non-regulat contained the area between 0 and 1 on the x-axis and 0 y-axis
 
 ### HEXAGON_3x2 — Polygon
 
