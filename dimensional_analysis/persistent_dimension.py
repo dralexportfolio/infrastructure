@@ -446,7 +446,7 @@ def estimatePointwiseDimension(db_path:Union[PosixPath, WindowsPath], softmax_di
 ##########################################################################
 def plotDimensionEstimateOfPoint(db_path:Union[PosixPath, WindowsPath], point_index:int, min_softmax_distance:Any, max_softmax_distance:Any, min_percent_variance:Any = 0,
 								 max_percent_variance:Any = 100, n_samples:int = 100, used_engine:str = "matplotlib", round_flag:bool = False, show_flag:bool = True, save_flag:bool = False):
-	# Generate a plot of the estimated dimension for the given point
+	# Save and/or show a plot of the estimated dimension for the given point
 	# Verify that the provided db file is a valid dimension database
 	verifyDimensionDatabase(db_path = db_path)
 
@@ -751,7 +751,7 @@ def plotDimensionEstimateOfPoint(db_path:Union[PosixPath, WindowsPath], point_in
 
 def plotDimensionEstimateOfSet(db_path:Union[PosixPath, WindowsPath], softmax_distance:Any, percent_variance:Any, plot_type:str,
 							   used_engine:str = "matplotlib", round_flag:bool = False, show_flag:bool = True, save_flag:bool = False):
-	# Generate a scatter plot representing the pointwise dimension estimates
+	# Save and/or show a scatter plot representing the pointwise dimension estimates
 	# Verify that the provided db file is a valid dimension database
 	verifyDimensionDatabase(db_path = db_path)
 
