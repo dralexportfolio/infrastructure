@@ -13,7 +13,7 @@ from scipy.sparse import diags
 ### Define a function for performing principal component analysis ###
 #####################################################################
 def performPCA(raw_data_array:ndarray, normalize_flag:bool = False, center_vector:ndarray = None, weight_vector:ndarray = None) -> dict:
-	# Compute information relevant to PCA analysis on the given raw data
+	# Compute information relevant to PCA analysis on the given raw data using the provided settings
 	# Verify the inputs
 	assert type(raw_data_array) == ndarray, "performPCA: Provided value for 'raw_data_array' must be a numpy.ndarray object"
 	assert len(raw_data_array.shape) == 2, "performPCA: Provided value for 'raw_data_array' must be a 2-dimensional numpy array"
