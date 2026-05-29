@@ -52,6 +52,7 @@ board_decorator = privacyDecorator(["_all_bevel_info_flag",			# class variables
 class Board:
 	### Initialize the class ###
 	def __init__(self, n_polygons:int, all_polygons:list, x_shift_per_polygon:list, y_shift_per_polygon:list):
+		# Process the provided lists of polygons and locations, also initialize the hash structure for efficiency
 		# Verify the inputs
 		assert type(n_polygons) == int, "Board::__init__: Provided value for 'n_polygons' must be an int object"
 		assert n_polygons > 0, "Board::__init__: Provided value for 'n_polygons' must be positive"
