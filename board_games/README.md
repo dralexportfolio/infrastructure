@@ -4,57 +4,57 @@ The 'board_games' repository contains the building blocks needed for rendering g
 
 #  Board Renders [(Link)](/board_games/Board.py)
 
-## Board — Class
-
 The idea of the Board class is that it takes lists of polygons and associated locations as input and outputs the result into a single rendered image. Note that the bevel, sun and color settings can be adjusted for each polygon in the board as defined for the Polygon class seen below.
+
+## Board — Class
 
 ### Board.\_\_init\_\_
 
-- Description: 
+- Description: Process the provided lists of polygons and locations, also initialize the hash structure for efficiency
 
-- Inputs: 
+- Inputs: int, list, list, list
 
-- Outputs: 
+- Outputs: N/A
 
 ### Board.preprocessAllBevelInfo
 
-- Description: 
+- Description: Preprocess all information related to the bevel for all polygons (or a specific one if index is provided)
 
-- Inputs: 
+- Inputs: Any, Any, int = None
 
-- Outputs: 
+- Outputs: N/A
 
 ### Board.preprocessAllSunInfo
 
-- Description: 
+- Description: Preprocess all information related to the sun for all polygons (or a specific one if index is provided)
 
-- Inputs: 
+- Inputs: Any, Any, int = None
 
-- Outputs: 
+- Outputs: N/A
 
 ### Board.closeFigures
 
-- Description: 
+- Description: Close the figures associated with all polygons and reset the flags
 
-- Inputs: 
+- Inputs: N/A
 
-- Outputs: 
+- Outputs: N/A
 
 ### Board.setTintShade
 
-- Description: 
+- Description: Set the tint shade for all polygons (or a specific one if index is provided)
 
-- Inputs: 
+- Inputs: RGB, int = None
 
-- Outputs: 
+- Outputs: N/A
 
 ### Board.render
 
-- Description: 
+- Description: Return a PIL image render of the board with the preprocessed settings
 
-- Inputs: 
+- Inputs: int, Any = 0, Any = 1
 
-- Outputs: 
+- Outputs: Image.Image
 
 # Beveled Polygons [(Link)](/board_games/Polygon.py)
 
