@@ -11,7 +11,6 @@ infrastructure_folder = Path(__file__).parent.parent
 path.insert(0, str(infrastructure_folder.joinpath("common_needs")))
 
 # Built-in modules
-from functools import partial
 from math import sqrt
 from multiprocessing import Pool, Process, Manager
 from multiprocessing.managers import BaseProxy
@@ -110,7 +109,7 @@ def _workerComputePCA(point_index:int):
 def _queueComputePCA(queue_proxy:BaseProxy, db_path:Union[PosixPath, WindowsPath]):
 	# Define a writer process for writing numpy array results sequentially to the db file
 	# Verify the inputs (but really only the queue, leave the path to the connection manager)
-	assert isinstance(queue_proxy, BaseProxy) == True, "_queueComputePCA: Provided value for 'queue_proxy' must be a instance of a BaseProxy object from multiprocessing.managers"
+	assert isinstance(queue_proxy, BaseProxy) == True, "_queueComputePCA: Provided value for 'queue_proxy' must be an instance of a BaseProxy object from multiprocessing.managers"
 
 	# Create a connection manager to associate with the db file
 	connection_manager = ConnectionManager(db_path = db_path)
@@ -477,7 +476,7 @@ def plotDimensionEstimateOfPoint(db_path:Union[PosixPath, WindowsPath], point_in
 	assert 0 <= max_percent_variance and max_percent_variance <= 100, "plotDimensionEstimateOfPoint: Provided value for 'max_percent_variance' must be >= 0 and <= 100"
 	assert min_percent_variance <= max_percent_variance, "plotDimensionEstimateOfPoint: Provided value for 'min_percent_variance' must be less than or equal to value for 'max_percent_variance'"
 	# Plot options
-	assert type(n_samples) == int, "plotDimensionEstimateOfPoint: Provided value for 'n_samples' must be a int object"
+	assert type(n_samples) == int, "plotDimensionEstimateOfPoint: Provided value for 'n_samples' must be an int object"
 	assert 10 <= n_samples and n_samples <= 1000, "plotDimensionEstimateOfPoint: Provided value for 'n_samples' must be >= 10 and <= 1000"
 	assert used_engine in ["matplotlib", "plotly"], "plotDimensionEstimateOfPoint: Provided value for 'used_engine' must be 'matplotlib' or 'plotly'"
 	assert type(round_flag) == bool, "plotDimensionEstimateOfPoint: Provided value for 'round_flag' must be a bool object"
