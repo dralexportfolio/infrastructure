@@ -2,10 +2,10 @@
 ### Import needed general dependencies ###
 ##########################################
 # DraleInfra objects
+from DraleInfra.board_games.Polygon import Polygon
 from DraleInfra.common_needs.color_helper import RGB
 from DraleInfra.common_needs.privacy_helper import privacyDecorator
 from DraleInfra.common_needs.type_helper import isListWithNumericEntries, isNumeric
-from DraleInfra.board_games.Polygon import Polygon
 
 # Built-in modules
 from copy import deepcopy
