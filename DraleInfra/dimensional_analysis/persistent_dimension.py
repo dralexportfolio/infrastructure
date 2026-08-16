@@ -3,10 +3,10 @@
 ##########################################
 # DraleInfra objects
 from DraleInfra.common_needs.color_helper import customSpectrum
-from DraleInfra.common_needs.dimension_reduction import performPCA
 from DraleInfra.common_needs.sqlite3_helper import addTable, appendRow, ConnectionManager, getColumnNames, getColumnTypes, getExistingTables, getRowCount, readColumn, readRow, sortTable
 from DraleInfra.common_needs.tkinter_helper import askSaveFilename
 from DraleInfra.common_needs.type_helper import isNumeric
+from DraleInfra.dimensional_analysis.dimension_reduction import performPCA
 
 # Built-in modules
 from math import sqrt
