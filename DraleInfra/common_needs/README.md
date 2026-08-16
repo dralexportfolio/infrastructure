@@ -2,7 +2,7 @@
 
 The 'common_needs' repository contains frequently used code which is a shared dependency for multiple projects.
 
-# Color Helper [(Link)](/common_needs/color_helper.py)
+# Color Helper [(Link)](/DraleInfra/common_needs/color_helper.py)
 
 Various modules in Python (e.g. Matplotlib and Plotly) use different conventions for how RGB colors are handled. The main idea of the color helper script is that it allows for easy conversion between these conventions (using the RGB class defined in this file). In addition, the color maps of Matplotlib and color scales of Plotly are easily accessible from this script in the form of this RGB format conversion object.
 
@@ -72,11 +72,11 @@ Various modules in Python (e.g. Matplotlib and Plotly) use different conventions
 
 - Outputs: RGB
 
-# LaTeX Helper [(Link)](/common_needs/latex_helper.py)
+# LaTeX Helper [(Link)](/DraleInfra/common_needs/latex_helper.py)
 
 This script runs in its entirety upon opening. The idea is that it (1) lets the user open a .txt file containing an equation written in LaTeX, (2) renders that equation using Matplotlib, (3) lets the user select a location to which the render should be saved, and (4) saves the rendered equation to a .png file. Note that only a single equation should be defined in each .txt file provided to the script. In addition, the MIN_WIDTH and MIN_HEIGHT parameters can be set in the .py file as lower bounds (in inches) on the render's dimensions; if not provided then the dimensions will be automatically selected.
 
-# Privacy Helper [(Link)](/common_needs/privacy_helper.py)
+# Privacy Helper [(Link)](/DraleInfra/common_needs/privacy_helper.py)
 
 As far as programming languages go, Python leaves much to be desired in terms of the concepts of public and private class attributes. The privacy helper script defines a class decorator which allows the user to specify attributes (both variables and functions) which should be accessible only from within the class itself. In addition, the ability for said class to be deep-copied can be controlled via a boolean which is passed to the decorator upon initialization of the class.
 
@@ -90,7 +90,7 @@ As far as programming languages go, Python leaves much to be desired in terms of
 
 - Outputs: Any
 
-# Spline Helper [(Link)](/common_needs/spline_helper.py)
+# Spline Helper [(Link)](/DraleInfra/common_needs/spline_helper.py)
 
 Interpolation between data points is an important tool used in a variety of settings. The spline helper script defines an abstract Spline class with basic infrastructure required for various types of interpolation. The file also contains linear and natural cubic splines built upon this abstract class but in principle other forms of interpolation could be built as well.
 
@@ -164,7 +164,7 @@ Interpolation between data points is an important tool used in a variety of sett
 
 - Outputs: Any
 
-# SQLite Helper [(Link)](/common_needs/sqlite_helper.py)
+# SQLite Helper [(Link)](/DraleInfra/common_needs/sqlite_helper.py)
 
 SQL databases are a very useful tool for storing large amounts of data. The SQLite helper script contains the ConnectionManager class (for maintaining a fast connection between Python and the database file) as well as a variety of functions for executing common commands on the database (such as reading and writing data).
 
@@ -448,7 +448,7 @@ SQL databases are a very useful tool for storing large amounts of data. The SQLi
 
 - Outputs: N/A
 
-# Tkinter Helper [(Link)](/common_needs/tkinter_helper.py)
+# Tkinter Helper [(Link)](/DraleInfra/common_needs/tkinter_helper.py)
 
 The Tkinter script is designed to be a wrapper for making Tkinter easier to use. Right now the main use of this script is to save and load files using dialog boxes, but the long-term plan is to add all the functions needed for easily drawing the canvas objects required for GUI applications.
 
@@ -506,7 +506,7 @@ The Tkinter script is designed to be a wrapper for making Tkinter easier to use.
 
 - Outputs: N/A
 
-# Type Helper [(Link)](/common_needs/type_helper.py)
+# Type Helper [(Link)](/DraleInfra/common_needs/type_helper.py)
 
 In addition to a lack of privacy, Python inherently doesn't really enforce type checking (and instead treats provided argument types as suggestions). There are a variety of common solutions for this problem, but for myself I simply use the type helper script as a shortcut to check types I frequently use in my project.
 
@@ -632,7 +632,7 @@ In addition to a lack of privacy, Python inherently doesn't really enforce type 
 
 - Outputs: bool
 
-# Vector Helper [(Link)](/common_needs/vector_helper.py)
+# Vector Helper [(Link)](/DraleInfra/common_needs/vector_helper.py)
 
 The vector field helper script contains two important classes. The VectorField class stores a grid of vectors which allows for computation and visualization of Jacobian-related values for the field. The VectorFieldGenerator class allows for stochastic creation of VectorField objects using interpolation between randomly chosen "base vectors". Note that the multiprocessing module is used to speed up computation and rendering of these fields.
 

@@ -2,7 +2,7 @@
 
 The 'dimensional_analysis' repository contains code for principal component analysis as well as a novel pointwise dimension estimation algorithm for use on a variety of data sets.
 
-# Dimension Reduction [(Link)](/dimensional_analysis/dimension_reduction.py)
+# Dimension Reduction [(Link)](/DraleInfra/dimensional_analysis/dimension_reduction.py)
 
 Principal component analysis (PCA) is a powerful tool for "compressing" high dimensional data into a lower dimensional representation in a way that attempts to maintain as much variance of the original data as possible. This script contains an implementation of the PCA algorithm.
 
@@ -16,7 +16,7 @@ Principal component analysis (PCA) is a powerful tool for "compressing" high dim
 
 - Outputs: dict
 
-# Persistent Dimension Estimation [(Link)](/dimensional_analysis/persistent_dimension.py)
+# Persistent Dimension Estimation [(Link)](/DraleInfra/dimensional_analysis/persistent_dimension.py)
 
 By weighting contributions based on proximity, it is possible to use PCA to estimate the local dimension around points in a high dimensional data set. By varying the strengths of these contributions and tracking the changes to estimated dimension one gets the novel "persistent" dimension estimation algorithm contained in this script.
 
