@@ -1,22 +1,13 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
-# Add paths for internal modules
-# Import dependencies
-from pathlib import Path
-from sys import path
-# Get the shared infrastructure folder
-infrastructure_folder = Path(__file__).parent.parent
-# Add the needed paths
-path.insert(0, str(infrastructure_folder.joinpath("common_needs")))
+# DraleInfra objects
+from DraleInfra.common_needs.privacy_helper import privacyDecorator
+from DraleInfra.common_needs.type_helper import isListWithNumericEntries
 
 # Built-in modules
 from abc import ABC, abstractmethod
 from typing import Tuple
-
-# Internal modules
-from privacy_helper import privacyDecorator
-from type_helper import isListWithNumericEntries
 
 
 ####################################################################################

@@ -1,26 +1,17 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
-# Add paths for internal modules
-# Import dependencies
-from pathlib import Path
-from sys import path
-# Get the shared infrastructure folder
-infrastructure_folder = Path(__file__).parent.parent
-# Add the needed paths
-path.insert(0, str(infrastructure_folder.joinpath("dimensional_analysis")))
+# DraleInfra objects
+from DraleInfra.common_needs.privacy_helper import privacyDecorator
+from DraleInfra.common_needs.tkinter_helper import askSaveFilename
+from DraleInfra.common_needs.type_helper import isNumeric
+from DraleInfra.dimensional_analysis.dimension_reduction import performPCA
 
 # Built-in modules
 from math import cos, pi, sin, sqrt
 from multiprocessing import Pool
 from os import cpu_count
 from typing import Any, Tuple
-
-# Internal modules
-from dimension_reduction import performPCA
-from privacy_helper import privacyDecorator
-from tkinter_helper import askSaveFilename
-from type_helper import isNumeric
 
 # External modules
 import matplotlib.pyplot as plt

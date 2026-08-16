@@ -1,14 +1,14 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
+# DraleInfra objects
+from DraleInfra.common_needs.privacy_helper import privacyDecorator
+from DraleInfra.common_needs.tkinter_helper import askSaveFilename
+from DraleInfra.common_needs.type_helper import isListWithNumericEntries, isNumeric
+
 # Built-in modules
 from abc import ABC, abstractmethod
 from typing import Any, Tuple
-
-# Internal modules
-from privacy_helper import privacyDecorator
-from tkinter_helper import askSaveFilename
-from type_helper import isListWithNumericEntries, isNumeric
 
 # External modules
 import matplotlib.pyplot as plt

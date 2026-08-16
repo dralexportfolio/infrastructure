@@ -1,13 +1,13 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
+# DraleInfra objects
+from DraleInfra.common_needs.privacy_helper import privacyDecorator
+from DraleInfra.common_needs.type_helper import isListWithNumericEntries, isNumeric
+
 # Built-in modules
 from math import sqrt
 from typing import Any, List, Tuple
-
-# Internal modules
-from privacy_helper import privacyDecorator
-from type_helper import isListWithNumericEntries, isNumeric
 
 # External modules
 from matplotlib.colors import ListedColormap

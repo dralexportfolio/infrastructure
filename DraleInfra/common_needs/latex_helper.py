@@ -1,8 +1,8 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
-# Internal modules
-from tkinter_helper import askOpenFilename, askSaveFilename
+# DraleInfra objects
+from DraleInfra.common_needs.tkinter_helper import askOpenFilename, askSaveFilename
 
 # External modules
 import matplotlib.pyplot as plt

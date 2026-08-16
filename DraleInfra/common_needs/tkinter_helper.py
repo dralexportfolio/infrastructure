@@ -1,17 +1,15 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
+# DraleInfra objects
+from DraleInfra.common_needs.color_helper import RGB
+from DraleInfra.common_needs.type_helper import isListWithStringEntries, isNumeric
+
 # Built-in modules
 from pathlib import Path, PosixPath, WindowsPath
-from typing import Any, Union
-
-# Built-in modules
 from tkinter import Canvas, Tk
 from tkinter.filedialog import askdirectory, askopenfilename, asksaveasfilename
-
-# Internal modules
-from color_helper import RGB
-from type_helper import isListWithStringEntries, isNumeric
+from typing import Any, Union
 
 
 ##################################################################

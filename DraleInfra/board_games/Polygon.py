@@ -1,24 +1,15 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
-# Add paths for internal modules
-# Import dependencies
-from pathlib import Path
-from sys import path
-# Get the shared infrastructure folder
-infrastructure_folder = Path(__file__).parent.parent
-# Add the needed paths
-path.insert(0, str(infrastructure_folder.joinpath("common_needs")))
+# DraleInfra objects
+from DraleInfra.common_needs.color_helper import RGB
+from DraleInfra.common_needs.privacy_helper import privacyDecorator
+from DraleInfra.common_needs.type_helper import isListWithNumericEntries, isNumeric, tolerantlyCompare
 
 # Built-in modules
 from io import BytesIO
 from math import acos, cos, pi, sin, sqrt, tan
 from typing import Any
-
-# Internal modules
-from color_helper import RGB
-from privacy_helper import privacyDecorator
-from type_helper import isListWithNumericEntries, isNumeric, tolerantlyCompare
 
 # External modules
 import matplotlib.patches as patches

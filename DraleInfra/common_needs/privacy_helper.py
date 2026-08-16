@@ -1,12 +1,12 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
+# DraleInfra objects
+from DraleInfra.common_needs.type_helper import isListWithStringEntries
+
 # Built-in modules
 from inspect import currentframe, getouterframes
 from typing import Any
-
-# Internal modules
-from type_helper import isListWithStringEntries
 
 
 #####################################################################

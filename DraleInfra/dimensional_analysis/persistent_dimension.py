@@ -1,14 +1,12 @@
 ##########################################
 ### Import needed general dependencies ###
 ##########################################
-# Add paths for internal modules
-# Import dependencies
-from pathlib import Path
-from sys import path
-# Get the shared infrastructure folder
-infrastructure_folder = Path(__file__).parent.parent
-# Add the needed paths
-path.insert(0, str(infrastructure_folder.joinpath("common_needs")))
+# DraleInfra objects
+from DraleInfra.common_needs.color_helper import customSpectrum
+from DraleInfra.common_needs.dimension_reduction import performPCA
+from DraleInfra.common_needs.sqlite3_helper import addTable, appendRow, ConnectionManager, getColumnNames, getColumnTypes, getExistingTables, getRowCount, readColumn, readRow, sortTable
+from DraleInfra.common_needs.tkinter_helper import askSaveFilename
+from DraleInfra.common_needs.type_helper import isNumeric
 
 # Built-in modules
 from math import sqrt
@@ -18,13 +16,6 @@ from os import cpu_count, remove
 from os.path import exists
 from pathlib import PosixPath, WindowsPath
 from typing import Any, Tuple, Union
-
-# Internal modules
-from color_helper import customSpectrum
-from dimension_reduction import performPCA
-from sqlite3_helper import addTable, appendRow, ConnectionManager, getColumnNames, getColumnTypes, getExistingTables, getRowCount, readColumn, readRow, sortTable
-from tkinter_helper import askSaveFilename
-from type_helper import isNumeric
 
 # External modules
 from matplotlib.cm import ScalarMappable
