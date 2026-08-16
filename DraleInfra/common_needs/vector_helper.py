@@ -166,7 +166,7 @@ vector_field_decorator = privacyDecorator(["_all_curls",							# class variables
 @vector_field_decorator
 class VectorField:
 	### Initialize the class ###
-	def __init__(self, n_rows:int, n_cols:int, all_vectors_x:ndarry, all_vectors_y:ndarry):
+	def __init__(self, n_rows:int, n_cols:int, all_vectors_x:ndarray, all_vectors_y:ndarray):
 		# Parse and store the provided x-data and y-data associated with a 2-dimensional vector field of the given size
 		# Verify the inputs
 		# Row and column count
