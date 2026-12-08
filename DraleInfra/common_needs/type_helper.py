@@ -264,3 +264,85 @@ def isListWithDictionaryEntries(list_to_check:list, allow_empty_flag:bool = True
 	
 	# Return True because break didn't occur
 	return True
+
+
+###################################################################################
+### Define functions for verifying that tuples have entries of the needed types ###
+###################################################################################
+# Numeric types
+def isTupleWithNumericEntries(tuple_to_check:tuple, include_numpy_flag:bool = False) -> bool:
+	# Determine if the entries of the provided tuple are all numeric (including numpy if needed)
+	# Verify the inputs
+	assert type(tuple_to_check) == tuple, "isTupleWithNumericEntries: Provided value for 'tuple_to_check' must be a tuple object"
+	
+	# Check the needed type(s), break if not
+	for entry in tuple_to_check:
+		if isNumeric(entry, include_numpy_flag = include_numpy_flag) == False:
+			return False
+	
+	# Return True because break didn't occur
+	return True
+	
+# String type
+def isTupleWithStringEntries(tuple_to_check:tuple, allow_empty_flag:bool = True) -> bool:
+	# Determine if the entries of the provided tuple are all strings (non-empty if needed)
+	# Verify the inputs
+	assert type(tuple_to_check) == tuple, "isTupleWithStringEntries: Provided value for 'tuple_to_check' must be a tuple object"
+	
+	# Check the needed type(s), break if not
+	for entry in tuple_to_check:
+		if type(entry) != str:
+			return False
+		elif allow_empty_flag == False and len(entry) == 0:
+			return False
+	
+	# Return True because break didn't occur
+	return True
+	
+# Tuple type
+def isTupleWithTupleEntries(tuple_to_check:tuple, allow_empty_flag:bool = True) -> bool:
+	# Determine if the entries of the provided tuple are all tuples (non-empty if needed)
+	# Verify the inputs
+	assert type(tuple_to_check) == tuple, "isTupleWithTupleEntries: Provided value for 'tuple_to_check' must be a tuple object"
+	
+	# Check the needed type(s), break if not
+	for entry in tuple_to_check:
+		if type(entry) != tuple:
+			return False
+		elif allow_empty_flag == False and len(entry) == 0:
+			return False
+	
+	# Return True because break didn't occur
+	return True
+	
+# List type
+def isTupleWithListEntries(tuple_to_check:tuple, allow_empty_flag:bool = True) -> bool:
+	# Determine if the entries of the provided tuple are all lists (non-empty if needed)
+	# Verify the inputs
+	assert type(tuple_to_check) == tuple, "isTupleWithListEntries: Provided value for 'tuple_to_check' must be a tuple object"
+	
+	# Check the needed type(s), break if not
+	for entry in tuple_to_check:
+		if type(entry) != list:
+			return False
+		elif allow_empty_flag == False and len(entry) == 0:
+			return False
+	
+	# Return True because break didn't occur
+	return True
+	
+# Dictionary type
+def isTupleWithDictionaryEntries(tuple_to_check:tuple, allow_empty_flag:bool = True) -> bool:
+	# Determine if the entries of the provided tuple are all dictionaries (non-empty if needed)
+	# Verify the inputs
+	assert type(tuple_to_check) == tuple, "isTupleWithDictionaryEntries: Provided value for 'tuple_to_check' must be a tuple object"
+	
+	# Check the needed type(s), break if not
+	for entry in tuple_to_check:
+		if type(entry) != dict:
+			return False
+		elif allow_empty_flag == False and len(entry) == 0:
+			return False
+	
+	# Return True because break didn't occur
+	return True
