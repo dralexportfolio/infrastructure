@@ -5,6 +5,10 @@
 from DraleInfra.common_needs.privacy_helper import privacyDecorator
 from DraleInfra.common_needs.type_helper import isNumeric, isTupleWithNumericEntries
 
+# Addtional dependencies
+from random import randint, random
+from typing import Self, Tuple
+
 
 ########################################################
 ### Define a class used for nodes of the neural tree ###
@@ -55,10 +59,7 @@ class NeuralTreeNode:
 		self._node_location = node_location
 
 		# Compute the node index using the node location
-		self._node_index = 2**len(self._node_location)
-		for char_index in range(len(self._node_location)):
-			if self._node_location[char_index] == "1":
-				self._node_index += 2**(len(self._node_location) - char_index - 1)
+		self._node_index = int("1" + self._node_location, 2)
 
 		# Initialize any additional needed storage
 		self._leaf_flag = True
@@ -66,6 +67,10 @@ class NeuralTreeNode:
 		self._child_1 = None
 
 	### Define external functions needed for accessing internally stored information ###
+	def getChildNodes(self) -> Tuple[Self, Self]:
+		# Return the stored child nodes (or None if they don't exist)
+		return (self._child_0, self._child_1)
+		
 	def getNodeDepth(self) -> int:
 		# Return an integer indicating the node depth in the tree
 		return len(self._node_location)
@@ -86,10 +91,81 @@ class NeuralTreeNode:
 		# Return a boolean indicating if this node is a leaf
 		return self._leaf_flag
 
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "0").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "1").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "00").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "01").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "10").getNodeIndex())
-print(NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "11").getNodeIndex())
+	### Define functions related to managing child nodes ###
+	def generateChildNodes(self) -> Tuple[Self, Self]:
+		# Perform the steps necessary for creating a pair of child nodes
+		# Randomly generate all necessary parameters for defining the child nodes
+		# Dimension along which to subdivide
+		cut_index = randint(0, self._n_dims)
+		# Relative percent at which cut occurs
+		cut_percent = random()
+		# Node values
+		node_value_0 = 2 * random() - 1
+		node_value_1 = 2 * random() - 1
+
+		# Compute the corner and width tuples for the child nodes
+		# Initialize as lists
+		corner_tuple_0 = [None for _ in range(self._n_dims)]
+		corner_tuple_1 = [None for _ in range(self._n_dims)]
+		width_tuple_0 = [None for _ in range(self._n_dims)]
+		width_tuple_1 = [None for _ in range(self._n_dims)]
+		# Compute the entries accordingly
+		for dim_index in range(self._n_dims):
+			if dim_index == cut_index:
+				# Cut along this dimension
+				corner_tuple_0[dim_index] = self._corner_tuple[dim_index]
+				corner_tuple_1[dim_index] = self._corner_tuple[dim_index] + self._width_tuple[dim_index] * cut_percent
+				width_tuple_0[dim_index] = self._width_tuple[dim_index] * cut_percent
+				width_tuple_1[dim_index] = self._width_tuple[dim_index] * (1 - cut_percent)
+			else:
+				# Don't cut along this dimension
+				corner_tuple_0[dim_index] = self._corner_tuple[dim_index]
+				corner_tuple_1[dim_index] = self._corner_tuple[dim_index]
+				width_tuple_0[dim_index] = self._width_tuple[dim_index]
+				width_tuple_1[dim_index] = self._width_tuple[dim_index]
+		# Convert to tuples
+		corner_tuple_0 = tuple(corner_tuple_0)
+		corner_tuple_1 = tuple(corner_tuple_1)
+		width_tuple_0 = tuple(width_tuple_0)
+		width_tuple_1 = tuple(width_tuple_1)
+
+		# Generate the child nodes accordingly
+		self._child_0 = NeuralTreeNode(n_dims = self._n_dims,
+									   corner_tuple = corner_tuple_0,
+									   width_tuple = width_tuple_0,
+									   node_value = node_value_0,
+									   node_location = "0" + self._node_location)
+		self._child_1 = NeuralTreeNode(n_dims = self._n_dims,
+									   corner_tuple = corner_tuple_1,
+									   width_tuple = width_tuple_1,
+									   node_value = node_value_1,
+									   node_location = "1" + self._node_location)
+		
+		# Mark that this node is no longer a leaf node
+		self._leaf_flag = False
+
+		# Return the newly created child nodes
+		return (self._child_0, self._child_1)
+
+	def removeChildNodes(self):
+		# Perform the steps necessary for deleting any existing child nodes
+		if self._leaf_flag == False:
+			# Delete the child nodes
+			self._child_0 = None
+			self._child_1 = None
+
+			# Mark that this node is now a leaf node
+			self._leaf_flag = True
+
+root = NeuralTreeNode(n_dims = 2, corner_tuple = (0, 0), width_tuple = (1, 1), node_value = 0, node_location = "")
+child_0, child_1 = root.generateChildNodes()
+child_00, child_01 = child_0.generateChildNodes()
+child_10, child_11 = child_1.generateChildNodes()
+
+print(root.getNodeIndex())
+print(child_0.getNodeIndex())
+print(child_1.getNodeIndex())
+print(child_00.getNodeIndex())
+print(child_01.getNodeIndex())
+print(child_10.getNodeIndex())
+print(child_11.getNodeIndex())
